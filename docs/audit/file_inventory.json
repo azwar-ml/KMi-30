@@ -1,0 +1,5258 @@
+[
+  {
+    "path": ".env",
+    "status": "ignored",
+    "purpose": "Configuration, assignment names only",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": ".env.example",
+    "status": "tracked",
+    "purpose": "Configuration, assignment names only",
+    "language": "example",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": ".gitignore",
+    "status": "tracked",
+    "purpose": "Supporting repository file",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "API_REFERENCE.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "BACKEND_IMPLEMENTATION.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "COMPLETION_REPORT.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "DEVELOPMENT.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "FUNCTIONS_BREAKDOWN.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "MyTXT.txt",
+    "status": "untracked",
+    "purpose": "Supporting repository file",
+    "language": "txt",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "NS-AFIA-Master-Architecture.md",
+    "status": "untracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "NS-AFIA_MASTER_PRODUCT_BLUEPRINT.md",
+    "status": "untracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "New Text Document.txt",
+    "status": "tracked-deleted",
+    "purpose": "Supporting repository file",
+    "language": "txt",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "QUICK_STATUS.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "README.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "SYSTEM_TEST_REPORT.md",
+    "status": "tracked",
+    "purpose": "Documentation or target specification",
+    "language": "md",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/.dockerignore",
+    "status": "tracked",
+    "purpose": "Supporting repository file",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/.env",
+    "status": "ignored",
+    "purpose": "Configuration, assignment names only",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/Dockerfile",
+    "status": "tracked",
+    "purpose": "Container or service configuration",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/dist/",
+    "status": "ignored",
+    "purpose": "Generated output, excluded recursively",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/node_modules/",
+    "status": "ignored",
+    "purpose": "Installed dependencies, excluded recursively",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/package-lock.json",
+    "status": "ignored",
+    "purpose": "Local npm dependency resolution",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/package.json",
+    "status": "tracked",
+    "purpose": "npm manifest",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/prisma/schema.prisma",
+    "status": "tracked",
+    "purpose": "Persistence and seed tooling",
+    "language": "prisma",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "backend/prisma/seed-with-data.ts",
+    "status": "tracked",
+    "purpose": "Persistence and seed tooling — seed-with-data.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@prisma/client"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@prisma/client"
+    ],
+    "exports": [],
+    "symbols": [
+      "backend/prisma/seed-with-data.ts:5:88",
+      "backend/prisma/seed-with-data.ts:38:1540",
+      "backend/prisma/seed-with-data.ts:77:3245",
+      "backend/prisma/seed-with-data.ts:202:6197",
+      "backend/prisma/seed-with-data.ts:235:7727",
+      "backend/prisma/seed-with-data.ts:261:8653",
+      "backend/prisma/seed-with-data.ts:265:8746"
+    ],
+    "constants": [
+      "prisma"
+    ],
+    "lines": 268,
+    "databaseOperations": [
+      "prisma.price.deleteMany",
+      "prisma.companyFundamental.deleteMany",
+      "prisma.shariaCompliance.deleteMany",
+      "prisma.kMI30Index.deleteMany",
+      "prisma.company.deleteMany",
+      "prisma.kMI30Index.create",
+      "prisma.price.create",
+      "prisma.companyFundamental.create",
+      "prisma.shariaCompliance.create",
+      "prisma.company.create",
+      "prisma.$disconnect"
+    ],
+    "apiOperations": [],
+    "activeUse": "No direct importing module found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@prisma/client"
+      ],
+      "parameters": [
+        "company",
+        "c",
+        "e"
+      ]
+    },
+    "outputs": {
+      "exports": [],
+      "returnSites": 0
+    },
+    "sideEffects": [
+      "console.log",
+      "historicalDate.setDate",
+      "console.error"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/prisma/seed.ts",
+    "status": "tracked",
+    "purpose": "Persistence and seed tooling — seed.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@prisma/client"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@prisma/client"
+    ],
+    "exports": [],
+    "symbols": [
+      "backend/prisma/seed.ts:61:1217",
+      "backend/prisma/seed.ts:131:3071",
+      "backend/prisma/seed.ts:135:3143"
+    ],
+    "constants": [
+      "prisma",
+      "KMI30_COMPANIES"
+    ],
+    "lines": 138,
+    "databaseOperations": [
+      "prisma.company.upsert",
+      "prisma.company.findUnique",
+      "prisma.kMI30Index.upsert",
+      "prisma.user.upsert",
+      "prisma.$disconnect"
+    ],
+    "apiOperations": [],
+    "activeUse": "No direct importing module found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@prisma/client"
+      ],
+      "parameters": [
+        "e"
+      ]
+    },
+    "outputs": {
+      "exports": [],
+      "returnSites": 0
+    },
+    "sideEffects": [
+      "console.log",
+      "console.error"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/app.controller.ts",
+    "status": "tracked",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "./app.service"
+    ],
+    "internalDependencies": [
+      "./app.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "AppController"
+    ],
+    "symbols": [
+      "backend/src/app.controller.ts:4:98",
+      "backend/src/app.controller.ts:6:145",
+      "backend/src/app.controller.ts:8:206"
+    ],
+    "constants": [],
+    "lines": 13,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/app.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "./app.service"
+      ],
+      "parameters": [
+        "appService"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "AppController"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/app.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/app.module.ts",
+    "status": "tracked",
+    "purpose": "Supporting repository file — app.module.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "@nestjs/schedule",
+      "@nestjs/throttler",
+      "./app.controller",
+      "./app.service",
+      "./prisma/prisma.module",
+      "./auth/auth.module",
+      "./stocks/stocks.module",
+      "./health/health.module",
+      "./cache/cache.module"
+    ],
+    "internalDependencies": [
+      "./app.controller",
+      "./app.service",
+      "./prisma/prisma.module",
+      "./auth/auth.module",
+      "./stocks/stocks.module",
+      "./health/health.module",
+      "./cache/cache.module"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "@nestjs/schedule",
+      "@nestjs/throttler"
+    ],
+    "exports": [
+      "AppModule"
+    ],
+    "symbols": [
+      "backend/src/app.module.ts:13:565"
+    ],
+    "constants": [],
+    "lines": 45,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/app.controller.ts",
+      "backend/src/app.service.ts",
+      "backend/src/prisma/prisma.module.ts",
+      "backend/src/auth/auth.module.ts",
+      "backend/src/stocks/stocks.module.ts",
+      "backend/src/health/health.module.ts",
+      "backend/src/cache/cache.module.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/config",
+        "@nestjs/schedule",
+        "@nestjs/throttler",
+        "./app.controller",
+        "./app.service",
+        "./prisma/prisma.module",
+        "./auth/auth.module",
+        "./stocks/stocks.module",
+        "./health/health.module",
+        "./cache/cache.module"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "AppModule"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/main.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/app.service.ts",
+    "status": "tracked",
+    "purpose": "Supporting repository file — app.service.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "AppService"
+    ],
+    "symbols": [
+      "backend/src/app.service.ts:3:48",
+      "backend/src/app.service.ts:5:92"
+    ],
+    "constants": [],
+    "lines": 9,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@nestjs/common"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "AppService"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/app.controller.ts",
+      "backend/src/app.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/auth/auth.controller.ts",
+    "status": "tracked",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "./auth.service"
+    ],
+    "internalDependencies": [
+      "./auth.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "AuthController"
+    ],
+    "symbols": [
+      "backend/src/auth/auth.controller.ts:4:129",
+      "backend/src/auth/auth.controller.ts:6:183",
+      "backend/src/auth/auth.controller.ts:8:237",
+      "backend/src/auth/auth.controller.ts:16:471"
+    ],
+    "constants": [],
+    "lines": 22,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/auth/auth.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "./auth.service"
+      ],
+      "parameters": [
+        "authService",
+        "body"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "AuthController"
+      ],
+      "returnSites": 2
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/auth/auth.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/auth/auth.module.ts",
+    "status": "tracked",
+    "purpose": "Credentials, JWT or role enforcement — auth.module.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/passport",
+      "@nestjs/jwt",
+      "@nestjs/config",
+      "./jwt.strategy",
+      "./roles.guard",
+      "./auth.service",
+      "./auth.controller",
+      "../prisma/prisma.module"
+    ],
+    "internalDependencies": [
+      "./jwt.strategy",
+      "./roles.guard",
+      "./auth.service",
+      "./auth.controller",
+      "../prisma/prisma.module"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/passport",
+      "@nestjs/jwt",
+      "@nestjs/config"
+    ],
+    "exports": [
+      "AuthModule"
+    ],
+    "symbols": [
+      "backend/src/auth/auth.module.ts:11:436",
+      "backend/src/auth/auth.module.ts:17:619"
+    ],
+    "constants": [],
+    "lines": 28,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/auth/jwt.strategy.ts",
+      "backend/src/auth/roles.guard.ts",
+      "backend/src/auth/auth.service.ts",
+      "backend/src/auth/auth.controller.ts",
+      "backend/src/prisma/prisma.module.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/passport",
+        "@nestjs/jwt",
+        "@nestjs/config",
+        "./jwt.strategy",
+        "./roles.guard",
+        "./auth.service",
+        "./auth.controller",
+        "../prisma/prisma.module"
+      ],
+      "parameters": [
+        "configService"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "AuthModule"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/app.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/auth/auth.service.ts",
+    "status": "tracked",
+    "purpose": "Hash and compare passwords, persist User, sign JWT",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "../prisma/prisma.service",
+      "@nestjs/jwt",
+      "bcrypt"
+    ],
+    "internalDependencies": [
+      "../prisma/prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/jwt",
+      "bcrypt"
+    ],
+    "exports": [
+      "AuthService"
+    ],
+    "symbols": [
+      "backend/src/auth/auth.service.ts:6:227",
+      "backend/src/auth/auth.service.ts:8:272",
+      "backend/src/auth/auth.service.ts:13:371",
+      "backend/src/auth/auth.service.ts:53:1266",
+      "backend/src/auth/auth.service.ts:87:2050"
+    ],
+    "constants": [],
+    "lines": 99,
+    "databaseOperations": [
+      "this.prisma.user.findUnique",
+      "this.prisma.user.create"
+    ],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "../prisma/prisma.service",
+        "@nestjs/jwt",
+        "bcrypt"
+      ],
+      "parameters": [
+        "prisma",
+        "jwtService",
+        "email",
+        "password",
+        "name",
+        "userId"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "AuthService"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [
+      20,
+      60,
+      66,
+      93
+    ],
+    "usedBy": [
+      "backend/src/auth/auth.controller.ts",
+      "backend/src/auth/auth.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/auth/jwt-auth.guard.ts",
+    "status": "tracked",
+    "purpose": "Credentials, JWT or role enforcement — jwt-auth.guard.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/passport"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/passport"
+    ],
+    "exports": [
+      "JwtAuthGuard"
+    ],
+    "symbols": [
+      "backend/src/auth/jwt-auth.guard.ts:4:95"
+    ],
+    "constants": [],
+    "lines": 6,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/passport"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "JwtAuthGuard"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [
+      "AuthGuard"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/health/health.controller.ts",
+      "backend/src/stocks/stocks.controller.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/auth/jwt.strategy.ts",
+    "status": "tracked",
+    "language": "TypeScript",
+    "imports": [
+      "passport-jwt",
+      "@nestjs/passport",
+      "@nestjs/common",
+      "@nestjs/config"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "passport-jwt",
+      "@nestjs/passport",
+      "@nestjs/common",
+      "@nestjs/config"
+    ],
+    "exports": [
+      "JwtPayload",
+      "JwtStrategy"
+    ],
+    "symbols": [
+      "backend/src/auth/jwt.strategy.ts:13:317",
+      "backend/src/auth/jwt.strategy.ts:17:446",
+      "backend/src/auth/jwt.strategy.ts:25:703"
+    ],
+    "constants": [],
+    "lines": 34,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "passport-jwt",
+        "@nestjs/passport",
+        "@nestjs/common",
+        "@nestjs/config"
+      ],
+      "parameters": [
+        "configService",
+        "payload"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "JwtPayload",
+        "JwtStrategy"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/auth/auth.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/auth/roles.guard.ts",
+    "status": "tracked",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/core"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/core"
+    ],
+    "exports": [
+      "export const Roles = Reflector.createDecorator<string[]>();",
+      "RolesGuard"
+    ],
+    "symbols": [
+      "backend/src/auth/roles.guard.ts:6:205",
+      "backend/src/auth/roles.guard.ts:8:272",
+      "backend/src/auth/roles.guard.ts:10:322"
+    ],
+    "constants": [
+      "Roles"
+    ],
+    "lines": 33,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/core"
+      ],
+      "parameters": [
+        "reflector",
+        "context"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "export const Roles = Reflector.createDecorator<string[]>();",
+        "RolesGuard"
+      ],
+      "returnSites": 2
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [
+      21,
+      25
+    ],
+    "usedBy": [
+      "backend/src/auth/auth.module.ts",
+      "backend/src/stocks/stocks.controller.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/cache/cache.module.ts",
+    "status": "tracked",
+    "purpose": "Cache configuration — cache.module.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/cache-manager",
+      "@nestjs/config",
+      "cache-manager-redis-yet"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/cache-manager",
+      "@nestjs/config",
+      "cache-manager-redis-yet"
+    ],
+    "exports": [
+      "CacheModule"
+    ],
+    "symbols": [
+      "backend/src/cache/cache.module.ts:10:338",
+      "backend/src/cache/cache.module.ts:15:473",
+      "backend/src/cache/cache.module.ts:37:1310"
+    ],
+    "constants": [],
+    "lines": 47,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/cache-manager",
+        "@nestjs/config",
+        "cache-manager-redis-yet"
+      ],
+      "parameters": [
+        "configService",
+        "times"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "CacheModule"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "console.warn"
+    ],
+    "validationEvidence": [
+      "parseInt"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/app.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/health/health.controller.ts",
+    "status": "tracked",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "./health.service",
+      "../auth/jwt-auth.guard"
+    ],
+    "internalDependencies": [
+      "./health.service",
+      "../auth/jwt-auth.guard"
+    ],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "HealthController"
+    ],
+    "symbols": [
+      "backend/src/health/health.controller.ts:5:171",
+      "backend/src/health/health.controller.ts:7:229",
+      "backend/src/health/health.controller.ts:9:287",
+      "backend/src/health/health.controller.ts:14:371"
+    ],
+    "constants": [],
+    "lines": 20,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/health/health.service.ts",
+      "backend/src/auth/jwt-auth.guard.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "./health.service",
+        "../auth/jwt-auth.guard"
+      ],
+      "parameters": [
+        "healthService"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "HealthController"
+      ],
+      "returnSites": 2
+    },
+    "sideEffects": [],
+    "validationEvidence": [
+      "UseGuards"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/health/health.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/health/health.module.ts",
+    "status": "tracked",
+    "purpose": "Operational status — health.module.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/axios",
+      "./health.service",
+      "./health.controller",
+      "../prisma/prisma.module"
+    ],
+    "internalDependencies": [
+      "./health.service",
+      "./health.controller",
+      "../prisma/prisma.module"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/axios"
+    ],
+    "exports": [
+      "HealthModule"
+    ],
+    "symbols": [
+      "backend/src/health/health.module.ts:7:254"
+    ],
+    "constants": [],
+    "lines": 13,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/health/health.service.ts",
+      "backend/src/health/health.controller.ts",
+      "backend/src/prisma/prisma.module.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/axios",
+        "./health.service",
+        "./health.controller",
+        "../prisma/prisma.module"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "HealthModule"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/app.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/health/health.service.ts",
+    "status": "tracked",
+    "purpose": "Read DB readiness and simulate external availability",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "../prisma/prisma.service",
+      "@nestjs/axios"
+    ],
+    "internalDependencies": [
+      "../prisma/prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/axios"
+    ],
+    "exports": [
+      "HealthService"
+    ],
+    "symbols": [
+      "backend/src/health/health.service.ts:5:161",
+      "backend/src/health/health.service.ts:9:259",
+      "backend/src/health/health.service.ts:14:360",
+      "backend/src/health/health.service.ts:30:707",
+      "backend/src/health/health.service.ts:40:961"
+    ],
+    "constants": [],
+    "lines": 95,
+    "databaseOperations": [
+      "this.prisma.user.count",
+      "this.prisma.geminiPingLog.create"
+    ],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "../prisma/prisma.service",
+        "@nestjs/axios"
+      ],
+      "parameters": [
+        "prisma",
+        "httpService"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "HealthService"
+      ],
+      "returnSites": 6
+    },
+    "sideEffects": [
+      "this.logger.error"
+    ],
+    "validationEvidence": [
+      "this.checkDatabase"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/health/health.controller.ts",
+      "backend/src/health/health.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/main.ts",
+    "status": "tracked",
+    "purpose": "Start Nest with Helmet, CORS and ValidationPipe",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/core",
+      "@nestjs/common",
+      "@nestjs/config",
+      "helmet",
+      "./app.module"
+    ],
+    "internalDependencies": [
+      "./app.module"
+    ],
+    "externalDependencies": [
+      "@nestjs/core",
+      "@nestjs/common",
+      "@nestjs/config",
+      "helmet"
+    ],
+    "exports": [],
+    "symbols": [
+      "backend/src/main.ts:7:227"
+    ],
+    "constants": [],
+    "lines": 37,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "backend/src/app.module.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/core",
+        "@nestjs/common",
+        "@nestjs/config",
+        "helmet",
+        "./app.module"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [],
+      "returnSites": 0
+    },
+    "sideEffects": [
+      "app.listen",
+      "logger.log"
+    ],
+    "validationEvidence": [
+      "ValidationPipe"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/prisma/prisma.module.ts",
+    "status": "tracked",
+    "purpose": "Persistence and seed tooling — prisma.module.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "./prisma.service"
+    ],
+    "internalDependencies": [
+      "./prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "PrismaModule"
+    ],
+    "symbols": [
+      "backend/src/prisma/prisma.module.ts:4:95"
+    ],
+    "constants": [],
+    "lines": 9,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "./prisma.service"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "PrismaModule"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/app.module.ts",
+      "backend/src/auth/auth.module.ts",
+      "backend/src/health/health.module.ts",
+      "backend/src/stocks/stocks.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/prisma/prisma.service.ts",
+    "status": "tracked",
+    "purpose": "Connect generated Prisma client during module init",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@prisma/client"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@prisma/client"
+    ],
+    "exports": [
+      "PrismaService"
+    ],
+    "symbols": [
+      "backend/src/prisma/prisma.service.ts:4:144",
+      "backend/src/prisma/prisma.service.ts:9:298",
+      "backend/src/prisma/prisma.service.ts:14:416",
+      "backend/src/prisma/prisma.service.ts:16:525"
+    ],
+    "constants": [],
+    "lines": 23,
+    "databaseOperations": [
+      "this.$connect",
+      "this.$disconnect"
+    ],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@prisma/client"
+      ],
+      "parameters": [
+        "app"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "PrismaService"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [
+      "this.logger.log"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/auth/auth.service.ts",
+      "backend/src/health/health.service.ts",
+      "backend/src/prisma/prisma.module.ts",
+      "backend/src/stocks/data-engine.service.ts",
+      "backend/src/stocks/data-sources.service.ts",
+      "backend/src/stocks/intelligence.service.ts",
+      "backend/src/stocks/shariah.service.ts",
+      "backend/src/stocks/stocks.service.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/data-engine.service.ts",
+    "status": "tracked",
+    "purpose": "Manual quote, historical and ZIP ingestion, logging, cache and database writes",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/cache-manager",
+      "cache-manager",
+      "@nestjs/axios",
+      "@nestjs/config",
+      "../prisma/prisma.service",
+      "rxjs",
+      "fs",
+      "path",
+      "jszip"
+    ],
+    "internalDependencies": [
+      "../prisma/prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/cache-manager",
+      "cache-manager",
+      "@nestjs/axios",
+      "@nestjs/config",
+      "rxjs",
+      "fs",
+      "path",
+      "jszip"
+    ],
+    "exports": [
+      "DataEngineService"
+    ],
+    "symbols": [
+      "backend/src/stocks/data-engine.service.ts:22:594",
+      "backend/src/stocks/data-engine.service.ts:28:825",
+      "backend/src/stocks/data-engine.service.ts:39:1193",
+      "backend/src/stocks/data-engine.service.ts:67:3010",
+      "backend/src/stocks/data-engine.service.ts:125:4592",
+      "backend/src/stocks/data-engine.service.ts:137:5114",
+      "backend/src/stocks/data-engine.service.ts:178:6207",
+      "backend/src/stocks/data-engine.service.ts:203:7218",
+      "backend/src/stocks/data-engine.service.ts:241:8207",
+      "backend/src/stocks/data-engine.service.ts:258:8725",
+      "backend/src/stocks/data-engine.service.ts:289:9534",
+      "backend/src/stocks/data-engine.service.ts:336:10860"
+    ],
+    "constants": [],
+    "lines": 374,
+    "databaseOperations": [
+      "this.prisma.scraperLog.create",
+      "this.prisma.company.findUnique",
+      "this.prisma.price.upsert",
+      "this.prisma.company.upsert",
+      "this.prisma.kMI30Index.upsert"
+    ],
+    "apiOperations": [
+      "this.httpService.get"
+    ],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/cache-manager",
+        "cache-manager",
+        "@nestjs/axios",
+        "@nestjs/config",
+        "../prisma/prisma.service",
+        "rxjs",
+        "fs",
+        "path",
+        "jszip"
+      ],
+      "parameters": [
+        "cacheManager",
+        "httpService",
+        "configService",
+        "prisma",
+        "item",
+        "symbol",
+        "days",
+        "s",
+        "prices",
+        "constituents"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "DataEngineService"
+      ],
+      "returnSites": 9
+    },
+    "sideEffects": [
+      "this.logger.log",
+      "this.logger.error",
+      "this.logger.warn",
+      "constituents.push"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/stocks/stocks.module.ts",
+      "backend/src/stocks/stocks.service.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/data-sources.service.ts",
+    "status": "tracked",
+    "purpose": "NewsAPI and IMF request mapping, fallback fixtures and keyword scores",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "@nestjs/axios",
+      "rxjs",
+      "../prisma/prisma.service"
+    ],
+    "internalDependencies": [
+      "../prisma/prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "@nestjs/axios",
+      "rxjs"
+    ],
+    "exports": [
+      "DataSourcesService"
+    ],
+    "symbols": [
+      "backend/src/stocks/data-sources.service.ts:26:627",
+      "backend/src/stocks/data-sources.service.ts:32:796",
+      "backend/src/stocks/data-sources.service.ts:44:1160",
+      "backend/src/stocks/data-sources.service.ts:61:1806",
+      "backend/src/stocks/data-sources.service.ts:82:2513",
+      "backend/src/stocks/data-sources.service.ts:158:4778",
+      "backend/src/stocks/data-sources.service.ts:185:5384",
+      "backend/src/stocks/data-sources.service.ts:186:5473",
+      "backend/src/stocks/data-sources.service.ts:196:5726",
+      "backend/src/stocks/data-sources.service.ts:204:6198",
+      "backend/src/stocks/data-sources.service.ts:213:6375",
+      "backend/src/stocks/data-sources.service.ts:270:8417"
+    ],
+    "constants": [],
+    "lines": 323,
+    "databaseOperations": [],
+    "apiOperations": [
+      "this.httpService.get"
+    ],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/config",
+        "@nestjs/axios",
+        "rxjs",
+        "../prisma/prisma.service"
+      ],
+      "parameters": [
+        "configService",
+        "httpService",
+        "prisma",
+        "article",
+        "text",
+        "k",
+        "title",
+        "description"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "DataSourcesService"
+      ],
+      "returnSites": 10
+    },
+    "sideEffects": [
+      "this.logger.log",
+      "this.logger.error"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/stocks/stocks.module.ts",
+      "backend/src/stocks/stocks.service.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/intelligence.service.ts",
+    "status": "tracked",
+    "purpose": "Build prompt/context, invoke Gemini, parse/store memo, select cache or fixtures",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "../prisma/prisma.service",
+      "@nestjs/axios",
+      "rxjs"
+    ],
+    "internalDependencies": [
+      "../prisma/prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "@nestjs/axios",
+      "rxjs"
+    ],
+    "exports": [
+      "IntelligenceService"
+    ],
+    "symbols": [
+      "backend/src/stocks/intelligence.service.ts:28:703",
+      "backend/src/stocks/intelligence.service.ts:33:858",
+      "backend/src/stocks/intelligence.service.ts:44:1167",
+      "backend/src/stocks/intelligence.service.ts:114:3444",
+      "backend/src/stocks/intelligence.service.ts:151:4426",
+      "backend/src/stocks/intelligence.service.ts:182:5435",
+      "backend/src/stocks/intelligence.service.ts:211:6922",
+      "backend/src/stocks/intelligence.service.ts:249:8210",
+      "backend/src/stocks/intelligence.service.ts:286:9286"
+    ],
+    "constants": [],
+    "lines": 366,
+    "databaseOperations": [
+      "this.prisma.company.findUnique",
+      "this.prisma.aIMemo.create",
+      "this.prisma.aIMemo.findFirst"
+    ],
+    "apiOperations": [
+      "this.httpService.post"
+    ],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/config",
+        "../prisma/prisma.service",
+        "@nestjs/axios",
+        "rxjs"
+      ],
+      "parameters": [
+        "configService",
+        "prisma",
+        "httpService",
+        "symbol",
+        "context",
+        "company",
+        "content"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "IntelligenceService"
+      ],
+      "returnSites": 9
+    },
+    "sideEffects": [
+      "this.logger.log",
+      "this.logger.error",
+      "this.logger.warn"
+    ],
+    "validationEvidence": [
+      "this.parseMemoResponse",
+      "JSON.parse"
+    ],
+    "explicitThrowLines": [
+      49,
+      63,
+      107,
+      144,
+      216,
+      242,
+      256
+    ],
+    "usedBy": [
+      "backend/src/stocks/stocks.module.ts",
+      "backend/src/stocks/stocks.service.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/mock-psx-api.service.ts",
+    "status": "tracked",
+    "purpose": "Optional configurable bridge and fallback prices, bypassed by active live sync",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "@nestjs/axios",
+      "rxjs"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/config",
+      "@nestjs/axios",
+      "rxjs"
+    ],
+    "exports": [
+      "MockPSXApiService"
+    ],
+    "symbols": [
+      "backend/src/stocks/mock-psx-api.service.ts:18:389",
+      "backend/src/stocks/mock-psx-api.service.ts:167:3328",
+      "backend/src/stocks/mock-psx-api.service.ts:178:3668",
+      "backend/src/stocks/mock-psx-api.service.ts:209:4699",
+      "backend/src/stocks/mock-psx-api.service.ts:210:4798",
+      "backend/src/stocks/mock-psx-api.service.ts:230:5443",
+      "backend/src/stocks/mock-psx-api.service.ts:232:5585",
+      "backend/src/stocks/mock-psx-api.service.ts:238:5674"
+    ],
+    "constants": [],
+    "lines": 242,
+    "databaseOperations": [],
+    "apiOperations": [
+      "this.httpService.get"
+    ],
+    "activeUse": "No direct importing module found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/config",
+        "@nestjs/axios",
+        "rxjs"
+      ],
+      "parameters": [
+        "configService",
+        "httpService",
+        "price",
+        "symbol",
+        "p"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "MockPSXApiService"
+      ],
+      "returnSites": 7
+    },
+    "sideEffects": [
+      "this.logger.log",
+      "this.logger.warn",
+      "this.logger.error"
+    ],
+    "validationEvidence": [
+      "parseFloat"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/shariah.service.ts",
+    "status": "tracked",
+    "purpose": "Calculate, persist and query ratio-based screening",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "../prisma/prisma.service"
+    ],
+    "internalDependencies": [
+      "../prisma/prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "ShariaService"
+    ],
+    "symbols": [
+      "backend/src/stocks/shariah.service.ts:11:294",
+      "backend/src/stocks/shariah.service.ts:20:576",
+      "backend/src/stocks/shariah.service.ts:26:736",
+      "backend/src/stocks/shariah.service.ts:137:4473",
+      "backend/src/stocks/shariah.service.ts:174:5544",
+      "backend/src/stocks/shariah.service.ts:194:6071",
+      "backend/src/stocks/shariah.service.ts:222:6893",
+      "backend/src/stocks/shariah.service.ts:242:7624",
+      "backend/src/stocks/shariah.service.ts:264:8211"
+    ],
+    "constants": [],
+    "lines": 287,
+    "databaseOperations": [
+      "this.prisma.company.findUnique",
+      "this.prisma.shariaCompliance.upsert",
+      "this.prisma.kMI30Index.findMany",
+      "this.prisma.shariaCompliance.findMany",
+      "this.prisma.shariaCompliance.count"
+    ],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "../prisma/prisma.service"
+      ],
+      "parameters": [
+        "prisma",
+        "companyId",
+        "symbol",
+        "debtAssetsRatio",
+        "nonHalalIncomeRatio"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "ShariaService"
+      ],
+      "returnSites": 11
+    },
+    "sideEffects": [
+      "this.logger.log",
+      "this.logger.warn",
+      "failingCriteria.push",
+      "this.logger.error"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [
+      36,
+      130,
+      167,
+      187,
+      283
+    ],
+    "usedBy": [
+      "backend/src/stocks/stocks.module.ts",
+      "backend/src/stocks/stocks.service.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "status": "tracked",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "./stocks.service",
+      "../auth/jwt-auth.guard",
+      "../auth/roles.guard"
+    ],
+    "internalDependencies": [
+      "./stocks.service",
+      "../auth/jwt-auth.guard",
+      "../auth/roles.guard"
+    ],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "StocksController"
+    ],
+    "symbols": [
+      "backend/src/stocks/stocks.controller.ts:6:263",
+      "backend/src/stocks/stocks.controller.ts:10:375",
+      "backend/src/stocks/stocks.controller.ts:15:497",
+      "backend/src/stocks/stocks.controller.ts:23:654",
+      "backend/src/stocks/stocks.controller.ts:39:1039",
+      "backend/src/stocks/stocks.controller.ts:47:1225",
+      "backend/src/stocks/stocks.controller.ts:56:1459",
+      "backend/src/stocks/stocks.controller.ts:67:1721",
+      "backend/src/stocks/stocks.controller.ts:78:2035",
+      "backend/src/stocks/stocks.controller.ts:89:2290",
+      "backend/src/stocks/stocks.controller.ts:100:2537",
+      "backend/src/stocks/stocks.controller.ts:108:2687",
+      "backend/src/stocks/stocks.controller.ts:116:2864",
+      "backend/src/stocks/stocks.controller.ts:125:3070",
+      "backend/src/stocks/stocks.controller.ts:136:3313"
+    ],
+    "constants": [],
+    "lines": 144,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/stocks/stocks.service.ts",
+      "backend/src/auth/jwt-auth.guard.ts",
+      "backend/src/auth/roles.guard.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "./stocks.service",
+        "../auth/jwt-auth.guard",
+        "../auth/roles.guard"
+      ],
+      "parameters": [
+        "stocksService",
+        "skip",
+        "take",
+        "search",
+        "symbol",
+        "body"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "StocksController"
+      ],
+      "returnSites": 13
+    },
+    "sideEffects": [],
+    "validationEvidence": [
+      "parseInt",
+      "UseGuards"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/stocks/stocks.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/stocks.module.ts",
+    "status": "tracked",
+    "purpose": "Market data, ingestion or financial analysis — stocks.module.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "@nestjs/axios",
+      "./stocks.service",
+      "./stocks.controller",
+      "./data-engine.service",
+      "./intelligence.service",
+      "./shariah.service",
+      "./data-sources.service",
+      "../prisma/prisma.module"
+    ],
+    "internalDependencies": [
+      "./stocks.service",
+      "./stocks.controller",
+      "./data-engine.service",
+      "./intelligence.service",
+      "./shariah.service",
+      "./data-sources.service",
+      "../prisma/prisma.module"
+    ],
+    "externalDependencies": [
+      "@nestjs/common",
+      "@nestjs/axios"
+    ],
+    "exports": [
+      "StocksModule"
+    ],
+    "symbols": [
+      "backend/src/stocks/stocks.module.ts:11:491"
+    ],
+    "constants": [],
+    "lines": 17,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/stocks/stocks.service.ts",
+      "backend/src/stocks/stocks.controller.ts",
+      "backend/src/stocks/data-engine.service.ts",
+      "backend/src/stocks/intelligence.service.ts",
+      "backend/src/stocks/shariah.service.ts",
+      "backend/src/stocks/data-sources.service.ts",
+      "backend/src/prisma/prisma.module.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "@nestjs/axios",
+        "./stocks.service",
+        "./stocks.controller",
+        "./data-engine.service",
+        "./intelligence.service",
+        "./shariah.service",
+        "./data-sources.service",
+        "../prisma/prisma.module"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "StocksModule"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "backend/src/app.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/src/stocks/stocks.service.ts",
+    "status": "tracked",
+    "purpose": "Wire ingestion, company queries, Shariah, memo and operational data",
+    "language": "TypeScript",
+    "imports": [
+      "@nestjs/common",
+      "./data-engine.service",
+      "./intelligence.service",
+      "./shariah.service",
+      "./data-sources.service",
+      "../prisma/prisma.service"
+    ],
+    "internalDependencies": [
+      "./data-engine.service",
+      "./intelligence.service",
+      "./shariah.service",
+      "./data-sources.service",
+      "../prisma/prisma.service"
+    ],
+    "externalDependencies": [
+      "@nestjs/common"
+    ],
+    "exports": [
+      "StocksService"
+    ],
+    "symbols": [
+      "backend/src/stocks/stocks.service.ts:8:352",
+      "backend/src/stocks/stocks.service.ts:12:450",
+      "backend/src/stocks/stocks.service.ts:23:748",
+      "backend/src/stocks/stocks.service.ts:37:1193",
+      "backend/src/stocks/stocks.service.ts:58:1927",
+      "backend/src/stocks/stocks.service.ts:89:2730",
+      "backend/src/stocks/stocks.service.ts:115:3558",
+      "backend/src/stocks/stocks.service.ts:145:4630",
+      "backend/src/stocks/stocks.service.ts:159:4908",
+      "backend/src/stocks/stocks.service.ts:171:5207",
+      "backend/src/stocks/stocks.service.ts:187:5797",
+      "backend/src/stocks/stocks.service.ts:196:6161",
+      "backend/src/stocks/stocks.service.ts:217:6813",
+      "backend/src/stocks/stocks.service.ts:233:7445",
+      "backend/src/stocks/stocks.service.ts:248:7939",
+      "backend/src/stocks/stocks.service.ts:260:8213",
+      "backend/src/stocks/stocks.service.ts:272:8518",
+      "backend/src/stocks/stocks.service.ts:287:8866",
+      "backend/src/stocks/stocks.service.ts:302:9210",
+      "backend/src/stocks/stocks.service.ts:314:9480",
+      "backend/src/stocks/stocks.service.ts:328:9850"
+    ],
+    "constants": [],
+    "lines": 339,
+    "databaseOperations": [
+      "this.prisma.kMI30Index.findMany",
+      "this.prisma.company.findMany",
+      "this.prisma.company.count",
+      "this.prisma.company.findUnique",
+      "this.prisma.scraperLog.findMany",
+      "this.prisma.aPILog.findMany"
+    ],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "backend/src/stocks/data-engine.service.ts",
+      "backend/src/stocks/intelligence.service.ts",
+      "backend/src/stocks/shariah.service.ts",
+      "backend/src/stocks/data-sources.service.ts",
+      "backend/src/prisma/prisma.service.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@nestjs/common",
+        "./data-engine.service",
+        "./intelligence.service",
+        "./shariah.service",
+        "./data-sources.service",
+        "../prisma/prisma.service"
+      ],
+      "parameters": [
+        "dataEngine",
+        "intelligence",
+        "sharia",
+        "dataSources",
+        "prisma",
+        "index",
+        "skip",
+        "take",
+        "search",
+        "company",
+        "symbol",
+        "price",
+        "symbols",
+        "c",
+        "prices"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "StocksService"
+      ],
+      "returnSites": 20
+    },
+    "sideEffects": [
+      "this.logger.error",
+      "this.logger.log"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [
+      51,
+      108,
+      128,
+      152,
+      164,
+      253,
+      265,
+      280,
+      295,
+      321,
+      335
+    ],
+    "usedBy": [
+      "backend/src/stocks/stocks.controller.ts",
+      "backend/src/stocks/stocks.module.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "backend/tsconfig.json",
+    "status": "tracked",
+    "purpose": "Supporting repository file",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "docker-compose.yml",
+    "status": "tracked",
+    "purpose": "Container or service configuration",
+    "language": "yml",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "frontend/.env",
+    "status": "ignored",
+    "purpose": "Configuration, assignment names only",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "frontend/.next/",
+    "status": "ignored",
+    "purpose": "Generated output, excluded recursively",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "frontend/next-env.d.ts",
+    "status": "tracked",
+    "purpose": "Supporting repository file — next-env.d.ts",
+    "language": "TypeScript",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": 6,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/next.config.js",
+    "status": "tracked",
+    "purpose": "Supporting repository file — next.config.js",
+    "language": "JavaScript",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [
+      "frontend/next.config.js:12:234"
+    ],
+    "constants": [
+      "nextConfig"
+    ],
+    "lines": 30,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/node_modules/",
+    "status": "ignored",
+    "purpose": "Installed dependencies, excluded recursively",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "frontend/package-lock.json",
+    "status": "ignored",
+    "purpose": "Local npm dependency resolution",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "frontend/package.json",
+    "status": "tracked",
+    "purpose": "npm manifest",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "frontend/postcss.config.js",
+    "status": "tracked",
+    "purpose": "Supporting repository file — postcss.config.js",
+    "language": "JavaScript",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": 7,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(auth)/login/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "next/navigation",
+      "react-hook-form",
+      "@hookform/resolvers/zod",
+      "zod",
+      "framer-motion",
+      "lucide-react",
+      "@/context/AuthContext"
+    ],
+    "internalDependencies": [
+      "@/context/AuthContext"
+    ],
+    "externalDependencies": [
+      "react",
+      "next/navigation",
+      "react-hook-form",
+      "@hookform/resolvers/zod",
+      "zod",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "LoginPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(auth)/login/page.tsx:25:695",
+      "frontend/src/app/(auth)/login/page.tsx:38:1055",
+      "frontend/src/app/(auth)/login/page.tsx:197:7152"
+    ],
+    "constants": [
+      "loginSchema"
+    ],
+    "lines": 228,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/context/AuthContext.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "next/navigation",
+        "react-hook-form",
+        "@hookform/resolvers/zod",
+        "zod",
+        "framer-motion",
+        "lucide-react",
+        "@/context/AuthContext"
+      ],
+      "parameters": [
+        "data"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "LoginPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [
+      "setServerError",
+      "router.push"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(auth)/register/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "next/navigation",
+      "react-hook-form",
+      "@hookform/resolvers/zod",
+      "zod",
+      "framer-motion",
+      "lucide-react",
+      "@/context/AuthContext"
+    ],
+    "internalDependencies": [
+      "@/context/AuthContext"
+    ],
+    "externalDependencies": [
+      "react",
+      "next/navigation",
+      "react-hook-form",
+      "@hookform/resolvers/zod",
+      "zod",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "RegisterPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(auth)/register/page.tsx:22:721",
+      "frontend/src/app/(auth)/register/page.tsx:32:977",
+      "frontend/src/app/(auth)/register/page.tsx:45:1363",
+      "frontend/src/app/(auth)/register/page.tsx:260:9547"
+    ],
+    "constants": [
+      "registerSchema"
+    ],
+    "lines": 291,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/context/AuthContext.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "next/navigation",
+        "react-hook-form",
+        "@hookform/resolvers/zod",
+        "zod",
+        "framer-motion",
+        "lucide-react",
+        "@/context/AuthContext"
+      ],
+      "parameters": [
+        "data"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "RegisterPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [
+      "setServerError",
+      "router.push"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/admin/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "@/components/admin/pulse-widget",
+      "@/hooks/useApi",
+      "lucide-react"
+    ],
+    "internalDependencies": [
+      "@/components/admin/pulse-widget",
+      "@/hooks/useApi"
+    ],
+    "externalDependencies": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "AdminPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/admin/page.tsx:20:448",
+      "frontend/src/app/(dashboard)/admin/page.tsx:67:2120",
+      "frontend/src/app/(dashboard)/admin/page.tsx:87:2993",
+      "frontend/src/app/(dashboard)/admin/page.tsx:107:3897",
+      "frontend/src/app/(dashboard)/admin/page.tsx:127:4786",
+      "frontend/src/app/(dashboard)/admin/page.tsx:154:5881",
+      "frontend/src/app/(dashboard)/admin/page.tsx:176:6903",
+      "frontend/src/app/(dashboard)/admin/page.tsx:197:7891"
+    ],
+    "constants": [],
+    "lines": 216,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/components/admin/pulse-widget.tsx",
+      "frontend/src/hooks/useApi.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "@/components/admin/pulse-widget",
+        "@/hooks/useApi",
+        "lucide-react"
+      ],
+      "parameters": [
+        "log"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "AdminPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [
+      "syncLive.mutate",
+      "syncHistorical.mutate",
+      "syncPSXHeader.mutate",
+      "auditShariah.mutate",
+      "setShowLogs"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/ai-committee/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "@/hooks/useApi",
+      "@/components/memo/intelligence-memo",
+      "react",
+      "framer-motion"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/components/memo/intelligence-memo"
+    ],
+    "externalDependencies": [
+      "framer-motion",
+      "react",
+      "framer-motion"
+    ],
+    "exports": [
+      "AICommitteePage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/ai-committee/page.tsx:12:336",
+      "frontend/src/app/(dashboard)/ai-committee/page.tsx:36:1401",
+      "frontend/src/app/(dashboard)/ai-committee/page.tsx:39:1516"
+    ],
+    "constants": [],
+    "lines": 102,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/components/memo/intelligence-memo.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "@/hooks/useApi",
+        "@/components/memo/intelligence-memo",
+        "react",
+        "framer-motion"
+      ],
+      "parameters": [
+        "company"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "AICommitteePage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [
+      "setSelectedSymbol"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/faq/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "@/components/ui/faq-accordion"
+    ],
+    "internalDependencies": [
+      "@/components/ui/faq-accordion"
+    ],
+    "externalDependencies": [
+      "framer-motion"
+    ],
+    "exports": [
+      "FAQPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/faq/page.tsx:12:316"
+    ],
+    "constants": [],
+    "lines": 80,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/components/ui/faq-accordion.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "@/components/ui/faq-accordion"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "FAQPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/health/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "@/hooks/useApi",
+      "@/components/admin/pulse-widget",
+      "react"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/components/admin/pulse-widget"
+    ],
+    "externalDependencies": [
+      "framer-motion",
+      "react"
+    ],
+    "exports": [
+      "HealthPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/health/page.tsx:11:279",
+      "frontend/src/app/(dashboard)/health/page.tsx:119:4555"
+    ],
+    "constants": [],
+    "lines": 149,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/components/admin/pulse-widget.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "@/hooks/useApi",
+        "@/components/admin/pulse-widget",
+        "react"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "HealthPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [
+      "setPingGemini"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/layout.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — layout.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "@/components/auth/ProtectedRoute",
+      "@/components/layout/sidebar",
+      "@/components/market/top-ticker"
+    ],
+    "internalDependencies": [
+      "@/components/auth/ProtectedRoute",
+      "@/components/layout/sidebar",
+      "@/components/market/top-ticker"
+    ],
+    "externalDependencies": [],
+    "exports": [
+      "ProtectedLayout"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/layout.tsx:9:278"
+    ],
+    "constants": [],
+    "lines": 36,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/components/auth/ProtectedRoute.tsx",
+      "frontend/src/components/layout/sidebar.tsx",
+      "frontend/src/components/market/top-ticker.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "@/components/auth/ProtectedRoute",
+        "@/components/layout/sidebar",
+        "@/components/market/top-ticker"
+      ],
+      "parameters": [
+        "{\r\n  children,\r\n}"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "ProtectedLayout"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/markets/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "react",
+      "lucide-react",
+      "@/hooks/useApi",
+      "@/lib/utils",
+      "lucide-react",
+      "@/types/api"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/lib/utils",
+      "@/types/api"
+    ],
+    "externalDependencies": [
+      "framer-motion",
+      "react",
+      "lucide-react",
+      "lucide-react"
+    ],
+    "exports": [
+      "MarketsPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/markets/page.tsx:17:564",
+      "frontend/src/app/(dashboard)/markets/page.tsx:25:893",
+      "frontend/src/app/(dashboard)/markets/page.tsx:26:933",
+      "frontend/src/app/(dashboard)/markets/page.tsx:29:1026",
+      "frontend/src/app/(dashboard)/markets/page.tsx:65:2295",
+      "frontend/src/app/(dashboard)/markets/page.tsx:124:4976",
+      "frontend/src/app/(dashboard)/markets/page.tsx:190:8420"
+    ],
+    "constants": [],
+    "lines": 222,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/lib/utils.ts",
+      "frontend/src/types/api.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "react",
+        "lucide-react",
+        "@/hooks/useApi",
+        "@/lib/utils",
+        "lucide-react",
+        "@/types/api"
+      ],
+      "parameters": [
+        "e",
+        "company",
+        "idx"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "MarketsPage"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "setTimeout",
+      "setSearchTerm",
+      "setDisplayCount"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/news/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "@/hooks/useApi",
+      "lucide-react",
+      "react"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi"
+    ],
+    "externalDependencies": [
+      "framer-motion",
+      "lucide-react",
+      "react"
+    ],
+    "exports": [
+      "NewsPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/news/page.tsx:8:258",
+      "frontend/src/app/(dashboard)/news/page.tsx:23:804",
+      "frontend/src/app/(dashboard)/news/page.tsx:26:920",
+      "frontend/src/app/(dashboard)/news/page.tsx:37:1277",
+      "frontend/src/app/(dashboard)/news/page.tsx:80:2927",
+      "frontend/src/app/(dashboard)/news/page.tsx:136:5006",
+      "frontend/src/app/(dashboard)/news/page.tsx:144:5343",
+      "frontend/src/app/(dashboard)/news/page.tsx:174:6611"
+    ],
+    "constants": [],
+    "lines": 194,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "@/hooks/useApi",
+        "lucide-react",
+        "react"
+      ],
+      "parameters": [
+        "date",
+        "sentiment",
+        "article",
+        "idx",
+        "indicator"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "NewsPage"
+      ],
+      "returnSites": 15
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "@/components/market/stock-data-table",
+      "@/components/memo/intelligence-memo",
+      "@/components/analysis/dcf-slider-lab",
+      "@/components/analysis/macro-risk-matrix",
+      "@/components/ui/neomorphic-scorecard",
+      "@/components/ui/shariah-badge",
+      "@/hooks/useApi"
+    ],
+    "internalDependencies": [
+      "@/components/market/stock-data-table",
+      "@/components/memo/intelligence-memo",
+      "@/components/analysis/dcf-slider-lab",
+      "@/components/analysis/macro-risk-matrix",
+      "@/components/ui/neomorphic-scorecard",
+      "@/components/ui/shariah-badge",
+      "@/hooks/useApi"
+    ],
+    "externalDependencies": [
+      "react",
+      "framer-motion"
+    ],
+    "exports": [
+      "DashboardPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/page.tsx:19:837"
+    ],
+    "constants": [],
+    "lines": 125,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/components/market/stock-data-table.tsx",
+      "frontend/src/components/memo/intelligence-memo.tsx",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx",
+      "frontend/src/components/analysis/macro-risk-matrix.tsx",
+      "frontend/src/components/ui/neomorphic-scorecard.tsx",
+      "frontend/src/components/ui/shariah-badge.tsx",
+      "frontend/src/hooks/useApi.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "@/components/market/stock-data-table",
+        "@/components/memo/intelligence-memo",
+        "@/components/analysis/dcf-slider-lab",
+        "@/components/analysis/macro-risk-matrix",
+        "@/components/ui/neomorphic-scorecard",
+        "@/components/ui/shariah-badge",
+        "@/hooks/useApi"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "DashboardPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/(dashboard)/shariah/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "@/hooks/useApi",
+      "@/components/ui/shariah-badge",
+      "lucide-react"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/components/ui/shariah-badge"
+    ],
+    "externalDependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "ShariaPage"
+    ],
+    "symbols": [
+      "frontend/src/app/(dashboard)/shariah/page.tsx:12:333",
+      "frontend/src/app/(dashboard)/shariah/page.tsx:97:4109"
+    ],
+    "constants": [],
+    "lines": 125,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/components/ui/shariah-badge.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "@/hooks/useApi",
+        "@/components/ui/shariah-badge",
+        "lucide-react"
+      ],
+      "parameters": [
+        "company"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "ShariaPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [
+      "parseInt"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/error.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — error.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "ErrorPage"
+    ],
+    "symbols": [
+      "frontend/src/app/error.tsx:9:230",
+      "frontend/src/app/error.tsx:16:347",
+      "frontend/src/app/error.tsx:17:430"
+    ],
+    "constants": [],
+    "lines": 114,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react"
+      ],
+      "parameters": [
+        "{ error, reset }"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "ErrorPage"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [
+      "console.error"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/globals.css",
+    "status": "tracked",
+    "purpose": "Routing or application composition",
+    "language": "css",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "frontend/src/app/layout.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — layout.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "next",
+      "next/font/google",
+      "./globals.css",
+      "@/lib/query-provider",
+      "@/context/AuthContext"
+    ],
+    "internalDependencies": [
+      "./globals.css",
+      "@/lib/query-provider",
+      "@/context/AuthContext"
+    ],
+    "externalDependencies": [
+      "next",
+      "next/font/google"
+    ],
+    "exports": [
+      "export const metadata: Metadata = {",
+      "RootLayout"
+    ],
+    "symbols": [
+      "frontend/src/app/layout.tsx:27:852"
+    ],
+    "constants": [
+      "inter",
+      "jetbrainsMono",
+      "metadata"
+    ],
+    "lines": 48,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/app/globals.css",
+      "frontend/src/lib/query-provider.tsx",
+      "frontend/src/context/AuthContext.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "next",
+        "next/font/google",
+        "./globals.css",
+        "@/lib/query-provider",
+        "@/context/AuthContext"
+      ],
+      "parameters": [
+        "{\r\n  children,\r\n}"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "export const metadata: Metadata = {",
+        "RootLayout"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/app/page.tsx",
+    "status": "tracked",
+    "purpose": "Routing or application composition — page.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "next/navigation",
+      "@/context/AuthContext",
+      "@/components/auth/ProtectedRoute",
+      "@/components/layout/sidebar",
+      "@/components/market/top-ticker",
+      "react",
+      "framer-motion",
+      "@/components/market/stock-data-table",
+      "@/components/memo/intelligence-memo",
+      "@/components/analysis/dcf-slider-lab",
+      "@/components/analysis/macro-risk-matrix",
+      "@/hooks/useApi"
+    ],
+    "internalDependencies": [
+      "@/context/AuthContext",
+      "@/components/auth/ProtectedRoute",
+      "@/components/layout/sidebar",
+      "@/components/market/top-ticker",
+      "@/components/market/stock-data-table",
+      "@/components/memo/intelligence-memo",
+      "@/components/analysis/dcf-slider-lab",
+      "@/components/analysis/macro-risk-matrix",
+      "@/hooks/useApi"
+    ],
+    "externalDependencies": [
+      "react",
+      "next/navigation",
+      "react",
+      "framer-motion"
+    ],
+    "exports": [
+      "RootPage"
+    ],
+    "symbols": [
+      "frontend/src/app/page.tsx:20:860",
+      "frontend/src/app/page.tsx:26:1141"
+    ],
+    "constants": [],
+    "lines": 117,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [
+      "frontend/src/context/AuthContext.tsx",
+      "frontend/src/components/auth/ProtectedRoute.tsx",
+      "frontend/src/components/layout/sidebar.tsx",
+      "frontend/src/components/market/top-ticker.tsx",
+      "frontend/src/components/market/stock-data-table.tsx",
+      "frontend/src/components/memo/intelligence-memo.tsx",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx",
+      "frontend/src/components/analysis/macro-risk-matrix.tsx",
+      "frontend/src/hooks/useApi.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "next/navigation",
+        "@/context/AuthContext",
+        "@/components/auth/ProtectedRoute",
+        "@/components/layout/sidebar",
+        "@/components/market/top-ticker",
+        "react",
+        "framer-motion",
+        "@/components/market/stock-data-table",
+        "@/components/memo/intelligence-memo",
+        "@/components/analysis/dcf-slider-lab",
+        "@/components/analysis/macro-risk-matrix",
+        "@/hooks/useApi"
+      ],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "RootPage"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "router.push"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/admin/pulse-widget.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — pulse-widget.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "@/hooks/useApi",
+      "@/lib/utils"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/lib/utils"
+    ],
+    "externalDependencies": [
+      "framer-motion"
+    ],
+    "exports": [
+      "AdminPulseWidget"
+    ],
+    "symbols": [
+      "frontend/src/components/admin/pulse-widget.tsx:12:287",
+      "frontend/src/components/admin/pulse-widget.tsx:75:1958"
+    ],
+    "constants": [],
+    "lines": 130,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/lib/utils.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "@/hooks/useApi",
+        "@/lib/utils"
+      ],
+      "parameters": [
+        "{ label, isOnline, latency }"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "AdminPulseWidget"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/admin/page.tsx",
+      "frontend/src/app/(dashboard)/health/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/analysis/dcf-slider-lab.tsx",
+    "status": "tracked",
+    "purpose": "Interactive illustrative two-stage DCF and implied upside",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "@/lib/utils"
+    ],
+    "internalDependencies": [
+      "@/lib/utils"
+    ],
+    "externalDependencies": [
+      "react",
+      "framer-motion"
+    ],
+    "exports": [
+      "DCFSliderLab"
+    ],
+    "symbols": [
+      "frontend/src/components/analysis/dcf-slider-lab.tsx:11:281",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx:18:427",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx:29:814",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx:49:1555",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx:51:1624",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx:101:3405",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx:134:4646"
+    ],
+    "constants": [],
+    "lines": 187,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/lib/utils.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "@/lib/utils"
+      ],
+      "parameters": [
+        "fairValue",
+        "{\r\n  currentPrice = 1450,\r\n  baseGrowthRate = 0.08,\r\n  baseWACC = 0.095,\r\n  onCalculate,\r\n}",
+        "e"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "DCFSliderLab"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "setTimeout",
+      "setDisplayFairValue",
+      "setGrowthRate",
+      "setWACC"
+    ],
+    "validationEvidence": [
+      "parseFloat"
+    ],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/page.tsx",
+      "frontend/src/app/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/analysis/macro-risk-matrix.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — macro-risk-matrix.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "recharts"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "framer-motion",
+      "recharts"
+    ],
+    "exports": [
+      "MacroRiskMatrix"
+    ],
+    "symbols": [
+      "frontend/src/components/analysis/macro-risk-matrix.tsx:28:500",
+      "frontend/src/components/analysis/macro-risk-matrix.tsx:100:2983"
+    ],
+    "constants": [],
+    "lines": 142,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "recharts"
+      ],
+      "parameters": [
+        "{ data }",
+        "value"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "MacroRiskMatrix"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/page.tsx",
+      "frontend/src/app/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/auth/ProtectedRoute.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — ProtectedRoute.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "@/context/AuthContext",
+      "next/navigation",
+      "react"
+    ],
+    "internalDependencies": [
+      "@/context/AuthContext"
+    ],
+    "externalDependencies": [
+      "next/navigation",
+      "react"
+    ],
+    "exports": [
+      "ProtectedRoute"
+    ],
+    "symbols": [
+      "frontend/src/components/auth/ProtectedRoute.tsx:10:229",
+      "frontend/src/components/auth/ProtectedRoute.tsx:14:406"
+    ],
+    "constants": [],
+    "lines": 39,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/context/AuthContext.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "@/context/AuthContext",
+        "next/navigation",
+        "react"
+      ],
+      "parameters": [
+        "{ children }"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "ProtectedRoute"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "router.push"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/layout.tsx",
+      "frontend/src/app/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/charts/CandlestickChart.tsx",
+    "status": "tracked",
+    "purpose": "Render OHLCV with lightweight-charts and DOM effects",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "lightweight-charts",
+      "framer-motion"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "lightweight-charts",
+      "framer-motion"
+    ],
+    "exports": [
+      "CandlestickChart"
+    ],
+    "symbols": [
+      "frontend/src/components/charts/CandlestickChart.tsx:28:544",
+      "frontend/src/components/charts/CandlestickChart.tsx:38:804",
+      "frontend/src/components/charts/CandlestickChart.tsx:52:1356",
+      "frontend/src/components/charts/CandlestickChart.tsx:103:2932",
+      "frontend/src/components/charts/CandlestickChart.tsx:125:3485",
+      "frontend/src/components/charts/CandlestickChart.tsx:140:4027",
+      "frontend/src/components/charts/CandlestickChart.tsx:159:4498",
+      "frontend/src/components/charts/CandlestickChart.tsx:163:4627"
+    ],
+    "constants": [],
+    "lines": 224,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "No direct importing module found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "lightweight-charts",
+        "framer-motion"
+      ],
+      "parameters": [
+        "{\r\n  data,\r\n  symbol = 'KMI-30',\r\n  height = 500,\r\n  onReady,\r\n}",
+        "candle"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "CandlestickChart"
+      ],
+      "returnSites": 4
+    },
+    "sideEffects": [
+      "series.setData",
+      "setIsReady",
+      "console.error",
+      "setError",
+      "seriesRef.current.setData"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/error/WidgetErrorBoundary.tsx",
+    "status": "tracked",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "WidgetErrorBoundary",
+      "withWidgetErrorBoundary"
+    ],
+    "symbols": [
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:23:524",
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:27:628",
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:32:756",
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:36:853",
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:40:1001",
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:44:1074",
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:90:2566",
+      "frontend/src/components/error/WidgetErrorBoundary.tsx:95:2725"
+    ],
+    "constants": [],
+    "lines": 103,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "No direct importing module found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react"
+      ],
+      "parameters": [
+        "props",
+        "error",
+        "errorInfo",
+        "Component",
+        "title",
+        "fallbackHeight"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "WidgetErrorBoundary",
+        "withWidgetErrorBoundary"
+      ],
+      "returnSites": 5
+    },
+    "sideEffects": [
+      "console.error",
+      "this.setState"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/layout/sidebar.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — sidebar.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "next/link",
+      "framer-motion",
+      "next/navigation",
+      "lucide-react"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "next/link",
+      "framer-motion",
+      "next/navigation",
+      "lucide-react"
+    ],
+    "exports": [
+      "Sidebar"
+    ],
+    "symbols": [
+      "frontend/src/components/layout/sidebar.tsx:30:619",
+      "frontend/src/components/layout/sidebar.tsx:56:1649",
+      "frontend/src/components/layout/sidebar.tsx:98:3277",
+      "frontend/src/components/layout/sidebar.tsx:108:3733",
+      "frontend/src/components/layout/sidebar.tsx:156:5854",
+      "frontend/src/components/layout/sidebar.tsx:204:7984",
+      "frontend/src/components/layout/sidebar.tsx:250:9882"
+    ],
+    "constants": [],
+    "lines": 256,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "next/link",
+        "framer-motion",
+        "next/navigation",
+        "lucide-react"
+      ],
+      "parameters": [
+        "item"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "Sidebar"
+      ],
+      "returnSites": 4
+    },
+    "sideEffects": [
+      "setIsOpen",
+      "setIsCollapsed"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/layout.tsx",
+      "frontend/src/app/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/market/stock-data-table.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — stock-data-table.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "@/hooks/useApi",
+      "@/hooks/useListOptimization",
+      "@/lib/utils",
+      "lucide-react",
+      "@/types/api"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/hooks/useListOptimization",
+      "@/lib/utils",
+      "@/types/api"
+    ],
+    "externalDependencies": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "StockDataTable"
+    ],
+    "symbols": [
+      "frontend/src/components/market/stock-data-table.tsx:17:551",
+      "frontend/src/components/market/stock-data-table.tsx:26:796",
+      "frontend/src/components/market/stock-data-table.tsx:37:1347",
+      "frontend/src/components/market/stock-data-table.tsx:78:2660",
+      "frontend/src/components/market/stock-data-table.tsx:103:3677",
+      "frontend/src/components/market/stock-data-table.tsx:109:4009",
+      "frontend/src/components/market/stock-data-table.tsx:115:4339",
+      "frontend/src/components/market/stock-data-table.tsx:125:4741",
+      "frontend/src/components/market/stock-data-table.tsx:130:4932",
+      "frontend/src/components/market/stock-data-table.tsx:144:5185",
+      "frontend/src/components/market/stock-data-table.tsx:147:5203",
+      "frontend/src/components/market/stock-data-table.tsx:223:7567"
+    ],
+    "constants": [
+      "MemoizedStockRow"
+    ],
+    "lines": 231,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/hooks/useListOptimization.ts",
+      "frontend/src/lib/utils.ts",
+      "frontend/src/types/api.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "@/hooks/useApi",
+        "@/hooks/useListOptimization",
+        "@/lib/utils",
+        "lucide-react",
+        "@/types/api"
+      ],
+      "parameters": [
+        "symbol",
+        "{ onSelectStock }",
+        "field",
+        "e",
+        "company",
+        "idx",
+        "{ company, index, onClick }",
+        "prevProps",
+        "nextProps"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "StockDataTable"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "setSortDirection",
+      "setSortBy"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/page.tsx",
+      "frontend/src/app/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/market/top-ticker.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — top-ticker.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "@/hooks/useApi",
+      "@/lib/utils",
+      "lucide-react",
+      "@/components/ui/DataFreshnessIndicator"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/lib/utils",
+      "@/components/ui/DataFreshnessIndicator"
+    ],
+    "externalDependencies": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "TopTicker"
+    ],
+    "symbols": [
+      "frontend/src/components/market/top-ticker.tsx:16:623",
+      "frontend/src/components/market/top-ticker.tsx:16:686",
+      "frontend/src/components/market/top-ticker.tsx:21:896",
+      "frontend/src/components/market/top-ticker.tsx:28:1079",
+      "frontend/src/components/market/top-ticker.tsx:57:2209",
+      "frontend/src/components/market/top-ticker.tsx:78:2792",
+      "frontend/src/components/market/top-ticker.tsx:81:2824",
+      "frontend/src/components/market/top-ticker.tsx:95:3418"
+    ],
+    "constants": [],
+    "lines": 121,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/lib/utils.ts",
+      "frontend/src/components/ui/DataFreshnessIndicator.tsx"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "@/hooks/useApi",
+        "@/lib/utils",
+        "lucide-react",
+        "@/components/ui/DataFreshnessIndicator"
+      ],
+      "parameters": [
+        "{ onSelectStock }",
+        "symbol",
+        "company",
+        "idx",
+        "{ company, onSelectStock }"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "TopTicker"
+      ],
+      "returnSites": 4
+    },
+    "sideEffects": [
+      "setLastUpdated"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/layout.tsx",
+      "frontend/src/app/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/memo/intelligence-memo.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — intelligence-memo.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "@/hooks/useApi",
+      "@/lib/utils",
+      "lucide-react",
+      "@/types/api"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi",
+      "@/lib/utils",
+      "@/types/api"
+    ],
+    "externalDependencies": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "IntelligenceMemo"
+    ],
+    "symbols": [
+      "frontend/src/components/memo/intelligence-memo.tsx:18:538",
+      "frontend/src/components/memo/intelligence-memo.tsx:93:3567",
+      "frontend/src/components/memo/intelligence-memo.tsx:99:3778",
+      "frontend/src/components/memo/intelligence-memo.tsx:100:3820",
+      "frontend/src/components/memo/intelligence-memo.tsx:125:4377",
+      "frontend/src/components/memo/intelligence-memo.tsx:128:4395",
+      "frontend/src/components/memo/intelligence-memo.tsx:129:4491",
+      "frontend/src/components/memo/intelligence-memo.tsx:131:4554",
+      "frontend/src/components/memo/intelligence-memo.tsx:142:4836",
+      "frontend/src/components/memo/intelligence-memo.tsx:167:5660"
+    ],
+    "constants": [],
+    "lines": 184,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts",
+      "frontend/src/lib/utils.ts",
+      "frontend/src/types/api.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "@/hooks/useApi",
+        "@/lib/utils",
+        "lucide-react",
+        "@/types/api"
+      ],
+      "parameters": [
+        "{ symbol }",
+        "section",
+        "idx",
+        "prev",
+        "{ section, index, isVisible, onVisible }",
+        "[entry]",
+        "recommendation"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "IntelligenceMemo"
+      ],
+      "returnSites": 7
+    },
+    "sideEffects": [
+      "setVisibleSections"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/ai-committee/page.tsx",
+      "frontend/src/app/(dashboard)/page.tsx",
+      "frontend/src/app/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/news/market-news-widget.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — market-news-widget.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "@/hooks/useApi",
+      "lucide-react"
+    ],
+    "internalDependencies": [
+      "@/hooks/useApi"
+    ],
+    "externalDependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "MarketNewsWidget"
+    ],
+    "symbols": [
+      "frontend/src/components/news/market-news-widget.tsx:10:248",
+      "frontend/src/components/news/market-news-widget.tsx:32:1011",
+      "frontend/src/components/news/market-news-widget.tsx:35:1139",
+      "frontend/src/components/news/market-news-widget.tsx:46:1496",
+      "frontend/src/components/news/market-news-widget.tsx:88:3038"
+    ],
+    "constants": [],
+    "lines": 140,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "No direct importing module found",
+    "resolvedImports": [
+      "frontend/src/hooks/useApi.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "@/hooks/useApi",
+        "lucide-react"
+      ],
+      "parameters": [
+        "date",
+        "sentiment",
+        "article",
+        "idx"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "MarketNewsWidget"
+      ],
+      "returnSites": 13
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/ui/DataFreshnessIndicator.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — DataFreshnessIndicator.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "framer-motion"
+    ],
+    "exports": [
+      "DataFreshnessIndicator"
+    ],
+    "symbols": [
+      "frontend/src/components/ui/DataFreshnessIndicator.tsx:16:361",
+      "frontend/src/components/ui/DataFreshnessIndicator.tsx:23:607",
+      "frontend/src/components/ui/DataFreshnessIndicator.tsx:26:675",
+      "frontend/src/components/ui/DataFreshnessIndicator.tsx:52:1532"
+    ],
+    "constants": [],
+    "lines": 83,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion"
+      ],
+      "parameters": [
+        "{\r\n  lastUpdated,\r\n  updateInterval = 1000,\r\n}"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "DataFreshnessIndicator"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "setInterval",
+      "setTimeago",
+      "setIsStale"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/components/market/top-ticker.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/ui/faq-accordion.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — faq-accordion.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "FAQAccordion"
+    ],
+    "symbols": [
+      "frontend/src/components/ui/faq-accordion.tsx:29:563",
+      "frontend/src/components/ui/faq-accordion.tsx:36:796",
+      "frontend/src/components/ui/faq-accordion.tsx:47:1083",
+      "frontend/src/components/ui/faq-accordion.tsx:57:1505"
+    ],
+    "constants": [
+      "DEFAULT_FAQ_ITEMS"
+    ],
+    "lines": 197,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion",
+        "lucide-react"
+      ],
+      "parameters": [
+        "{\r\n  items = DEFAULT_FAQ_ITEMS,\r\n  title = 'People Also Ask',\r\n  defaultOpen,\r\n}",
+        "id",
+        "item",
+        "index"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "FAQAccordion"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [
+      "setOpenId"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/faq/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/ui/neomorphic-scorecard.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — neomorphic-scorecard.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "framer-motion"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "framer-motion"
+    ],
+    "exports": [
+      "NeomorphicScorecard"
+    ],
+    "symbols": [
+      "frontend/src/components/ui/neomorphic-scorecard.tsx:17:352",
+      "frontend/src/components/ui/neomorphic-scorecard.tsx:26:563",
+      "frontend/src/components/ui/neomorphic-scorecard.tsx:27:601",
+      "frontend/src/components/ui/neomorphic-scorecard.tsx:28:649",
+      "frontend/src/components/ui/neomorphic-scorecard.tsx:32:751"
+    ],
+    "constants": [],
+    "lines": 131,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "framer-motion"
+      ],
+      "parameters": [
+        "{\r\n  label,\r\n  value,\r\n  description,\r\n  symbol,\r\n}",
+        "val"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "NeomorphicScorecard"
+      ],
+      "returnSites": 5
+    },
+    "sideEffects": [
+      "setTimeout",
+      "setDisplayValue"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/components/ui/shariah-badge.tsx",
+    "status": "tracked",
+    "purpose": "Presentation and interaction — shariah-badge.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "framer-motion",
+      "lucide-react",
+      "@/lib/utils"
+    ],
+    "internalDependencies": [
+      "@/lib/utils"
+    ],
+    "externalDependencies": [
+      "framer-motion",
+      "lucide-react"
+    ],
+    "exports": [
+      "ShariaHardGateBadge"
+    ],
+    "symbols": [
+      "frontend/src/components/ui/shariah-badge.tsx:18:467",
+      "frontend/src/components/ui/shariah-badge.tsx:67:2028"
+    ],
+    "constants": [],
+    "lines": 131,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/lib/utils.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "framer-motion",
+        "lucide-react",
+        "@/lib/utils"
+      ],
+      "parameters": [
+        "{\r\n  debtRatio,\r\n  rating,\r\n  showAlert = false,\r\n}",
+        "star"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "ShariaHardGateBadge"
+      ],
+      "returnSites": 1
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/page.tsx",
+      "frontend/src/app/(dashboard)/shariah/page.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/context/AuthContext.tsx",
+    "status": "tracked",
+    "purpose": "Hydrate authentication state, call auth routes and store session",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "next/navigation"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "next/navigation"
+    ],
+    "exports": [
+      "UserRole",
+      "User",
+      "AuthProvider",
+      "useAuth"
+    ],
+    "symbols": [
+      "frontend/src/context/AuthContext.tsx:26:633",
+      "frontend/src/context/AuthContext.tsx:27:698",
+      "frontend/src/context/AuthContext.tsx:28:775",
+      "frontend/src/context/AuthContext.tsx:30:820",
+      "frontend/src/context/AuthContext.tsx:35:933",
+      "frontend/src/context/AuthContext.tsx:42:1281",
+      "frontend/src/context/AuthContext.tsx:60:1777",
+      "frontend/src/context/AuthContext.tsx:94:2744",
+      "frontend/src/context/AuthContext.tsx:128:3746",
+      "frontend/src/context/AuthContext.tsx:142:4070",
+      "frontend/src/context/AuthContext.tsx:166:4594"
+    ],
+    "constants": [
+      "AuthContext"
+    ],
+    "lines": 173,
+    "databaseOperations": [],
+    "apiOperations": [
+      "fetch"
+    ],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "next/navigation"
+      ],
+      "parameters": [
+        "email",
+        "password",
+        "name",
+        "role",
+        "{ children }"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "UserRole",
+        "User",
+        "AuthProvider",
+        "useAuth"
+      ],
+      "returnSites": 5
+    },
+    "sideEffects": [
+      "localStorage.getItem",
+      "setToken",
+      "setUser",
+      "console.error",
+      "localStorage.removeItem",
+      "setIsLoading",
+      "localStorage.setItem",
+      "router.push"
+    ],
+    "validationEvidence": [
+      "JSON.parse"
+    ],
+    "explicitThrowLines": [
+      72,
+      88,
+      106,
+      122,
+      169
+    ],
+    "usedBy": [
+      "frontend/src/app/(auth)/login/page.tsx",
+      "frontend/src/app/(auth)/register/page.tsx",
+      "frontend/src/app/layout.tsx",
+      "frontend/src/app/page.tsx",
+      "frontend/src/components/auth/ProtectedRoute.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/hooks/useApi.ts",
+    "status": "tracked",
+    "purpose": "Client state and data fetching — useApi.ts",
+    "language": "TypeScript",
+    "imports": [
+      "@tanstack/react-query",
+      "@/lib/api",
+      "@/types/api"
+    ],
+    "internalDependencies": [
+      "@/lib/api",
+      "@/types/api"
+    ],
+    "externalDependencies": [
+      "@tanstack/react-query"
+    ],
+    "exports": [
+      "export const useKMI30 = () => {",
+      "export const useStockDetails = (symbol: string | null | undefined) => {",
+      "export const useMemo = (symbol: string | null | undefined) => {",
+      "export const useAllCompanies = (skip: number = 0, take: number = 20, search: string = '') => {",
+      "export const useMarketNews = () => {",
+      "export const useMacroIndicators = () => {",
+      "export const useShariaStatus = () => {",
+      "export const useNonCompliantStocks = () => {",
+      "export const useSystemHealth = () => {",
+      "export const useGeminiPing = (enabled = false) => {",
+      "export const useScraperLogs = (enabled = false) => {",
+      "export const useLatencyLogs = (enabled = false) => {",
+      "export const useSyncLivePrices = () => {",
+      "export const useSyncHistorical = () => {",
+      "export const useSyncPSXHeader = () => {",
+      "export const useAuditShariah = () => {"
+    ],
+    "symbols": [
+      "frontend/src/hooks/useApi.ts:21:562",
+      "frontend/src/hooks/useApi.ts:24:641",
+      "frontend/src/hooks/useApi.ts:32:820",
+      "frontend/src/hooks/useApi.ts:35:942",
+      "frontend/src/hooks/useApi.ts:45:1208",
+      "frontend/src/hooks/useApi.ts:48:1327",
+      "frontend/src/hooks/useApi.ts:58:1633",
+      "frontend/src/hooks/useApi.ts:61:1786",
+      "frontend/src/hooks/useApi.ts:69:1971",
+      "frontend/src/hooks/useApi.ts:72:2049",
+      "frontend/src/hooks/useApi.ts:84:2448",
+      "frontend/src/hooks/useApi.ts:88:2557",
+      "frontend/src/hooks/useApi.ts:91:2636",
+      "frontend/src/hooks/useApi.ts:105:2984",
+      "frontend/src/hooks/useApi.ts:141:4254",
+      "frontend/src/hooks/useApi.ts:144:4335",
+      "frontend/src/hooks/useApi.ts:152:4551",
+      "frontend/src/hooks/useApi.ts:155:4639",
+      "frontend/src/hooks/useApi.ts:167:5018",
+      "frontend/src/hooks/useApi.ts:170:5098",
+      "frontend/src/hooks/useApi.ts:179:5332",
+      "frontend/src/hooks/useApi.ts:182:5432",
+      "frontend/src/hooks/useApi.ts:195:5811",
+      "frontend/src/hooks/useApi.ts:198:5914",
+      "frontend/src/hooks/useApi.ts:207:6110",
+      "frontend/src/hooks/useApi.ts:210:6213",
+      "frontend/src/hooks/useApi.ts:223:6592",
+      "frontend/src/hooks/useApi.ts:227:6686",
+      "frontend/src/hooks/useApi.ts:231:6801",
+      "frontend/src/hooks/useApi.ts:238:6981",
+      "frontend/src/hooks/useApi.ts:242:7075",
+      "frontend/src/hooks/useApi.ts:246:7215",
+      "frontend/src/hooks/useApi.ts:252:7341",
+      "frontend/src/hooks/useApi.ts:256:7435",
+      "frontend/src/hooks/useApi.ts:260:7549",
+      "frontend/src/hooks/useApi.ts:266:7674",
+      "frontend/src/hooks/useApi.ts:270:7768",
+      "frontend/src/hooks/useApi.ts:274:7881"
+    ],
+    "constants": [
+      "useKMI30",
+      "useStockDetails",
+      "useMemo",
+      "useAllCompanies",
+      "useMarketNews",
+      "useMacroIndicators",
+      "useShariaStatus",
+      "useNonCompliantStocks",
+      "useSystemHealth",
+      "useGeminiPing",
+      "useScraperLogs",
+      "useLatencyLogs",
+      "useSyncLivePrices",
+      "useSyncHistorical",
+      "useSyncPSXHeader",
+      "useAuditShariah"
+    ],
+    "lines": 279,
+    "databaseOperations": [],
+    "apiOperations": [
+      "stocksAPI.getKMI30",
+      "stocksAPI.getStockDetails",
+      "stocksAPI.getMemo",
+      "stocksAPI.getAllCompanies",
+      "stocksAPI.getMarketNews",
+      "stocksAPI.getMacroIndicators",
+      "stocksAPI.getShariaStatus",
+      "stocksAPI.getNonCompliant",
+      "healthAPI.getHealth",
+      "healthAPI.pingGemini",
+      "adminAPI.getScraperLogs",
+      "adminAPI.getLatencyLogs",
+      "adminAPI.syncLivePrices",
+      "adminAPI.syncHistorical",
+      "adminAPI.syncPSXHeader",
+      "adminAPI.auditShariah"
+    ],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [
+      "frontend/src/lib/api.ts",
+      "frontend/src/types/api.ts"
+    ],
+    "inputs": {
+      "imports": [
+        "@tanstack/react-query",
+        "@/lib/api",
+        "@/types/api"
+      ],
+      "parameters": [
+        "symbol",
+        "skip",
+        "take",
+        "search",
+        "attemptIndex",
+        "enabled",
+        "symbols"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "export const useKMI30 = () => {",
+        "export const useStockDetails = (symbol: string | null | undefined) => {",
+        "export const useMemo = (symbol: string | null | undefined) => {",
+        "export const useAllCompanies = (skip: number = 0, take: number = 20, search: string = '') => {",
+        "export const useMarketNews = () => {",
+        "export const useMacroIndicators = () => {",
+        "export const useShariaStatus = () => {",
+        "export const useNonCompliantStocks = () => {",
+        "export const useSystemHealth = () => {",
+        "export const useGeminiPing = (enabled = false) => {",
+        "export const useScraperLogs = (enabled = false) => {",
+        "export const useLatencyLogs = (enabled = false) => {",
+        "export const useSyncLivePrices = () => {",
+        "export const useSyncHistorical = () => {",
+        "export const useSyncPSXHeader = () => {",
+        "export const useAuditShariah = () => {"
+      ],
+      "returnSites": 35
+    },
+    "sideEffects": [
+      "console.warn"
+    ],
+    "validationEvidence": [
+      "queryClient.invalidateQueries"
+    ],
+    "explicitThrowLines": [
+      36,
+      49
+    ],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/admin/page.tsx",
+      "frontend/src/app/(dashboard)/ai-committee/page.tsx",
+      "frontend/src/app/(dashboard)/health/page.tsx",
+      "frontend/src/app/(dashboard)/markets/page.tsx",
+      "frontend/src/app/(dashboard)/news/page.tsx",
+      "frontend/src/app/(dashboard)/page.tsx",
+      "frontend/src/app/(dashboard)/shariah/page.tsx",
+      "frontend/src/app/page.tsx",
+      "frontend/src/components/admin/pulse-widget.tsx",
+      "frontend/src/components/market/stock-data-table.tsx",
+      "frontend/src/components/market/top-ticker.tsx",
+      "frontend/src/components/memo/intelligence-memo.tsx",
+      "frontend/src/components/news/market-news-widget.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/hooks/useListOptimization.ts",
+    "status": "tracked",
+    "purpose": "Client state and data fetching — useListOptimization.ts",
+    "language": "TypeScript",
+    "imports": [
+      "react"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react"
+    ],
+    "exports": [
+      "SortDirection",
+      "StockItem",
+      "useStockListSorting",
+      "useStockListFiltering",
+      "useStockListOperations",
+      "usePriceChangeColor",
+      "useTrendDirection",
+      "useSearchInputHandler",
+      "useSortToggle"
+    ],
+    "symbols": [
+      "frontend/src/hooks/useListOptimization.ts:19:366",
+      "frontend/src/hooks/useListOptimization.ts:26:529",
+      "frontend/src/hooks/useListOptimization.ts:31:703",
+      "frontend/src/hooks/useListOptimization.ts:34:794",
+      "frontend/src/hooks/useListOptimization.ts:59:1408",
+      "frontend/src/hooks/useListOptimization.ts:63:1532",
+      "frontend/src/hooks/useListOptimization.ts:68:1669",
+      "frontend/src/hooks/useListOptimization.ts:79:1935",
+      "frontend/src/hooks/useListOptimization.ts:98:2420",
+      "frontend/src/hooks/useListOptimization.ts:99:2492",
+      "frontend/src/hooks/useListOptimization.ts:110:2754",
+      "frontend/src/hooks/useListOptimization.ts:111:2831",
+      "frontend/src/hooks/useListOptimization.ts:124:3193",
+      "frontend/src/hooks/useListOptimization.ts:125:3250",
+      "frontend/src/hooks/useListOptimization.ts:127:3301",
+      "frontend/src/hooks/useListOptimization.ts:136:3486",
+      "frontend/src/hooks/useListOptimization.ts:141:3654"
+    ],
+    "constants": [],
+    "lines": 152,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react"
+      ],
+      "parameters": [
+        "key",
+        "data",
+        "sortBy",
+        "direction",
+        "a",
+        "b",
+        "searchTerm",
+        "item",
+        "change",
+        "changePercent",
+        "setSearchTerm",
+        "term",
+        "value",
+        "currentDirection",
+        "currentField",
+        "targetField"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "SortDirection",
+        "StockItem",
+        "useStockListSorting",
+        "useStockListFiltering",
+        "useStockListOperations",
+        "usePriceChangeColor",
+        "useTrendDirection",
+        "useSearchInputHandler",
+        "useSortToggle"
+      ],
+      "returnSites": 26
+    },
+    "sideEffects": [
+      "setSearchTerm"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/components/market/stock-data-table.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/lib/api.ts",
+    "status": "tracked",
+    "purpose": "Client infrastructure and helpers — api.ts",
+    "language": "TypeScript",
+    "imports": [
+      "axios"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "axios"
+    ],
+    "exports": [
+      "ApiResponse",
+      "ApiErrorResponse",
+      "export const stocksAPI = {",
+      "export const adminAPI = {",
+      "export const healthAPI = {"
+    ],
+    "symbols": [
+      "frontend/src/lib/api.ts:21:536",
+      "frontend/src/lib/api.ts:30:790",
+      "frontend/src/lib/api.ts:39:951",
+      "frontend/src/lib/api.ts:40:978",
+      "frontend/src/lib/api.ts:73:1674",
+      "frontend/src/lib/api.ts:74:1727",
+      "frontend/src/lib/api.ts:75:1789",
+      "frontend/src/lib/api.ts:76:1864",
+      "frontend/src/lib/api.ts:78:2019",
+      "frontend/src/lib/api.ts:79:2080",
+      "frontend/src/lib/api.ts:80:2139",
+      "frontend/src/lib/api.ts:81:2201",
+      "frontend/src/lib/api.ts:86:2321",
+      "frontend/src/lib/api.ts:87:2377",
+      "frontend/src/lib/api.ts:88:2469",
+      "frontend/src/lib/api.ts:89:2529",
+      "frontend/src/lib/api.ts:90:2589",
+      "frontend/src/lib/api.ts:91:2653",
+      "frontend/src/lib/api.ts:96:2767",
+      "frontend/src/lib/api.ts:97:2808"
+    ],
+    "constants": [
+      "BASE_API_URL",
+      "api",
+      "stocksAPI",
+      "adminAPI",
+      "healthAPI"
+    ],
+    "lines": 99,
+    "databaseOperations": [],
+    "apiOperations": [
+      "api.get",
+      "api.post"
+    ],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "axios"
+      ],
+      "parameters": [
+        "config",
+        "error",
+        "response",
+        "symbol",
+        "skip",
+        "take",
+        "search",
+        "symbols"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "ApiResponse",
+        "ApiErrorResponse",
+        "export const stocksAPI = {",
+        "export const adminAPI = {",
+        "export const healthAPI = {"
+      ],
+      "returnSites": 3
+    },
+    "sideEffects": [
+      "localStorage.getItem",
+      "localStorage.removeItem"
+    ],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/hooks/useApi.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/lib/query-provider.tsx",
+    "status": "tracked",
+    "purpose": "Client infrastructure and helpers — query-provider.tsx",
+    "language": "TypeScript",
+    "imports": [
+      "react",
+      "@tanstack/react-query"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "react",
+      "@tanstack/react-query"
+    ],
+    "exports": [
+      "QueryProvider"
+    ],
+    "symbols": [
+      "frontend/src/lib/query-provider.tsx:22:833",
+      "frontend/src/lib/query-provider.tsx:29:1153",
+      "frontend/src/lib/query-provider.tsx:35:1341",
+      "frontend/src/lib/query-provider.tsx:45:1485"
+    ],
+    "constants": [
+      "queryClient"
+    ],
+    "lines": 52,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "react",
+        "@tanstack/react-query"
+      ],
+      "parameters": [
+        "failureCount",
+        "error",
+        "attemptIndex",
+        "{ children }"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "QueryProvider"
+      ],
+      "returnSites": 4
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/layout.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/lib/utils.ts",
+    "status": "tracked",
+    "purpose": "Client infrastructure and helpers — utils.ts",
+    "language": "TypeScript",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [
+      "export const formatCurrency = (value: number | null | undefined): string => {",
+      "export const formatPercent = (value: number | null | undefined, decimals = 2): string => {",
+      "export const formatPercentChange = (value: number | null | undefined, decimals = 2): string => {",
+      "export const formatCompactNumber = (value: number | null | undefined): string => {",
+      "export const getValueColor = (value: number | null | undefined): string => {",
+      "export const getValueBgColor = (value: number | null | undefined): string => {",
+      "export const formatTime = (date: Date | string, format: 'date' | 'time' | 'datetime' = 'datetime'): string => {",
+      "export const clamp = (value: number, min: number, max: number): number => {",
+      "export const mapRange = (value: number, min: number, max: number, outMin: number, outMax: number): number => {",
+      "export const getShariaStatus = (",
+      "export const getRatingColor = (rating: number | null | undefined): string => {"
+    ],
+    "symbols": [
+      "frontend/src/lib/utils.ts:4:83",
+      "frontend/src/lib/utils.ts:17:429",
+      "frontend/src/lib/utils.ts:25:700",
+      "frontend/src/lib/utils.ts:34:1030",
+      "frontend/src/lib/utils.ts:57:1592",
+      "frontend/src/lib/utils.ts:67:1903",
+      "frontend/src/lib/utils.ts:77:2216",
+      "frontend/src/lib/utils.ts:94:2680",
+      "frontend/src/lib/utils.ts:101:2863",
+      "frontend/src/lib/utils.ts:108:3102",
+      "frontend/src/lib/utils.ts:128:3672"
+    ],
+    "constants": [
+      "formatCurrency",
+      "formatPercent",
+      "formatPercentChange",
+      "formatCompactNumber",
+      "getValueColor",
+      "getValueBgColor",
+      "formatTime",
+      "clamp",
+      "mapRange",
+      "getShariaStatus",
+      "getRatingColor"
+    ],
+    "lines": 135,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [],
+      "parameters": [
+        "value",
+        "decimals",
+        "date",
+        "format",
+        "min",
+        "max",
+        "outMin",
+        "outMax",
+        "debtRatio",
+        "threshold",
+        "rating"
+      ]
+    },
+    "outputs": {
+      "exports": [
+        "export const formatCurrency = (value: number | null | undefined): string => {",
+        "export const formatPercent = (value: number | null | undefined, decimals = 2): string => {",
+        "export const formatPercentChange = (value: number | null | undefined, decimals = 2): string => {",
+        "export const formatCompactNumber = (value: number | null | undefined): string => {",
+        "export const getValueColor = (value: number | null | undefined): string => {",
+        "export const getValueBgColor = (value: number | null | undefined): string => {",
+        "export const formatTime = (date: Date | string, format: 'date' | 'time' | 'datetime' = 'datetime'): string => {",
+        "export const clamp = (value: number, min: number, max: number): number => {",
+        "export const mapRange = (value: number, min: number, max: number, outMin: number, outMax: number): number => {",
+        "export const getShariaStatus = (",
+        "export const getRatingColor = (rating: number | null | undefined): string => {"
+      ],
+      "returnSites": 31
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/markets/page.tsx",
+      "frontend/src/components/admin/pulse-widget.tsx",
+      "frontend/src/components/analysis/dcf-slider-lab.tsx",
+      "frontend/src/components/market/stock-data-table.tsx",
+      "frontend/src/components/market/top-ticker.tsx",
+      "frontend/src/components/memo/intelligence-memo.tsx",
+      "frontend/src/components/ui/shariah-badge.tsx"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/src/types/api.ts",
+    "status": "tracked",
+    "purpose": "Type contracts — api.ts",
+    "language": "TypeScript",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [
+      "Company",
+      "Price",
+      "KMI30Company",
+      "StockDetails",
+      "Fundamentals",
+      "DCFAnalysis",
+      "Recommendation",
+      "AIMemo",
+      "ShariaComplianceStatus",
+      "ShariaCompliance",
+      "ShariaComplianceSummary",
+      "SystemHealth",
+      "GeminiPingResponse",
+      "ScraperLog",
+      "APILog",
+      "User",
+      "AuthResponse"
+    ],
+    "symbols": [],
+    "constants": [],
+    "lines": 226,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Direct first-party import found",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [],
+      "parameters": []
+    },
+    "outputs": {
+      "exports": [
+        "Company",
+        "Price",
+        "KMI30Company",
+        "StockDetails",
+        "Fundamentals",
+        "DCFAnalysis",
+        "Recommendation",
+        "AIMemo",
+        "ShariaComplianceStatus",
+        "ShariaCompliance",
+        "ShariaComplianceSummary",
+        "SystemHealth",
+        "GeminiPingResponse",
+        "ScraperLog",
+        "APILog",
+        "User",
+        "AuthResponse"
+      ],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [
+      "frontend/src/app/(dashboard)/markets/page.tsx",
+      "frontend/src/components/market/stock-data-table.tsx",
+      "frontend/src/components/memo/intelligence-memo.tsx",
+      "frontend/src/hooks/useApi.ts"
+    ],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/tailwind.config.ts",
+    "status": "tracked",
+    "purpose": "Supporting repository file — tailwind.config.ts",
+    "language": "TypeScript",
+    "imports": [
+      "tailwindcss",
+      "tailwindcss/defaultTheme"
+    ],
+    "internalDependencies": [],
+    "externalDependencies": [
+      "tailwindcss",
+      "tailwindcss/defaultTheme"
+    ],
+    "exports": [],
+    "symbols": [
+      "frontend/tailwind.config.ts:117:4293"
+    ],
+    "constants": [
+      "config"
+    ],
+    "lines": 145,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Framework or build entry/configuration candidate",
+    "resolvedImports": [],
+    "inputs": {
+      "imports": [
+        "tailwindcss",
+        "tailwindcss/defaultTheme"
+      ],
+      "parameters": [
+        "{ addUtilities }"
+      ]
+    },
+    "outputs": {
+      "exports": [],
+      "returnSites": 0
+    },
+    "sideEffects": [],
+    "validationEvidence": [],
+    "explicitThrowLines": [],
+    "usedBy": [],
+    "testCoverage": "No first-party suite discovered; see isolated probes",
+    "implementationVerification": "Source parsed; runtime scope documented in audit reports"
+  },
+  {
+    "path": "frontend/tsconfig.json",
+    "status": "tracked",
+    "purpose": "Supporting repository file",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "node_modules/",
+    "status": "ignored",
+    "purpose": "Installed dependencies, excluded recursively",
+    "language": null,
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "package-lock.json",
+    "status": "ignored",
+    "purpose": "Local npm dependency resolution",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  },
+  {
+    "path": "package.json",
+    "status": "tracked",
+    "purpose": "npm manifest",
+    "language": "json",
+    "imports": [],
+    "internalDependencies": [],
+    "externalDependencies": [],
+    "exports": [],
+    "symbols": [],
+    "constants": [],
+    "lines": null,
+    "databaseOperations": [],
+    "apiOperations": [],
+    "activeUse": "Check framework registration, JSX or static entry points",
+    "resolvedImports": []
+  }
+]

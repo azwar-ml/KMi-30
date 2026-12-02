@@ -1,0 +1,12 @@
+.git
+**/node_modules
+**/.next
+**/dist
+**/.env
+**/.env.*
+**/.prisma-generate-*
+**/package-lock.json
+data
+logs
+artifacts
+docs

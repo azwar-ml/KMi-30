@@ -1,0 +1,36 @@
+name: Verify workspace
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      DATABASE_URL: postgresql://ci:ci@127.0.0.1:1/ns_afia_ci
+      JWT_SECRET: synthetic-ci-only-secret
+      NEXT_TELEMETRY_DISABLED: '1'
+      PRISMA_HIDE_UPDATE_MESSAGE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --dir apps/api run prisma:generate
+      - run: pnpm --dir apps/api exec prisma validate --schema ../../database/prisma/schema.prisma
+      - run: pnpm --dir apps/api run type-check
+      - run: pnpm --dir apps/web run type-check
+      - run: pnpm --dir apps/api run lint
+      - run: pnpm --dir apps/web run lint --no-cache
+      - run: pnpm --dir apps/api test --runInBand --no-cache
+      - run: pnpm --dir apps/api run build
+      - run: pnpm --dir apps/web run build

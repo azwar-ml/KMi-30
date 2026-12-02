@@ -1,0 +1,600 @@
+[
+  {
+    "method": "GET",
+    "route": "/",
+    "path": "backend/src/app.controller.ts",
+    "line": 8,
+    "handler": "getHello",
+    "parameters": [],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Get",
+      "this.appService.getHello"
+    ],
+    "verification": "Loopback status or unauthenticated rejection verified only",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Public liveness message",
+    "request": "",
+    "response": "string",
+    "database": "None",
+    "consumer": "None",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "method": "POST",
+    "route": "/auth/register",
+    "path": "backend/src/auth/auth.controller.ts",
+    "line": 8,
+    "handler": "register",
+    "parameters": [
+      {
+        "name": "body",
+        "type": "{ email: string; password: string; name: string }",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Post",
+      "HttpCode",
+      "Body",
+      "this.authService.register"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 201,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Register",
+    "request": "JSON email/password/name",
+    "response": "access_token and user projection",
+    "database": "User lookup/create",
+    "consumer": "AuthContext register",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      201,
+      409
+    ]
+  },
+  {
+    "method": "POST",
+    "route": "/auth/login",
+    "path": "backend/src/auth/auth.controller.ts",
+    "line": 16,
+    "handler": "login",
+    "parameters": [
+      {
+        "name": "body",
+        "type": "{ email: string; password: string }",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Post",
+      "HttpCode",
+      "Body",
+      "this.authService.login"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 201,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Login",
+    "request": "JSON email/password",
+    "response": "access_token and user projection",
+    "database": "User lookup",
+    "consumer": "AuthContext login",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      201,
+      401
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/health",
+    "path": "backend/src/health/health.controller.ts",
+    "line": 9,
+    "handler": "getHealth",
+    "parameters": [],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Get",
+      "this.healthService.getSystemHealth"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "System dependency summary",
+    "request": "None",
+    "response": "status, timestamp, database, gemini, services",
+    "database": "User count and optional ping log",
+    "consumer": "Health page/admin pulse",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/health/gemini-ping",
+    "path": "backend/src/health/health.controller.ts",
+    "line": 14,
+    "handler": "pingGemini",
+    "parameters": [],
+    "authentication": "Bearer JWT",
+    "roles": [],
+    "calls": [
+      "Get",
+      "UseGuards",
+      "this.healthService.pingGemini"
+    ],
+    "verification": "Loopback status or unauthenticated rejection verified only",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Simulated Gemini status",
+    "request": "None",
+    "response": "status, latency, message",
+    "database": "Optional GeminiPingLog writes",
+    "consumer": "Health page",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200,
+      401
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/kmi-30",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 15,
+    "handler": "getKMI30",
+    "parameters": [],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Get",
+      "this.stocksService.getKMI30Companies"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "KMI-30 rows",
+    "request": "None",
+    "response": "array of membership/company/quote projections",
+    "database": "KMI30Index and related Company/Price/ShariaCompliance",
+    "consumer": "Ticker, dashboard, AI committee",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/all/paginated",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 23,
+    "handler": "getAllCompanies",
+    "parameters": [
+      {
+        "name": "skip",
+        "type": "string",
+        "optional": true,
+        "rest": false
+      },
+      {
+        "name": "take",
+        "type": "string",
+        "optional": true,
+        "rest": false
+      },
+      {
+        "name": "search",
+        "type": "string",
+        "optional": true,
+        "rest": false
+      }
+    ],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Get",
+      "Query",
+      "this.stocksService.getAllCompaniesWithPagination",
+      "parseInt"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Company search",
+    "request": "skip, take, search query",
+    "response": "paginated company projection",
+    "database": "Company count and findMany",
+    "consumer": "Markets/stock table",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/:symbol",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 39,
+    "handler": "getStock",
+    "parameters": [
+      {
+        "name": "symbol",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Get",
+      "Param",
+      "this.stocksService.getStockDetails"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Stock details",
+    "request": "symbol path",
+    "response": "company, related prices, fundamentals and compliance",
+    "database": "Company lookup",
+    "consumer": "Dashboard/terminal",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/:symbol/memo",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 47,
+    "handler": "getMemo",
+    "parameters": [
+      {
+        "name": "symbol",
+        "type": "string",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "authentication": "Bearer JWT",
+    "roles": [],
+    "calls": [
+      "Get",
+      "UseGuards",
+      "Param",
+      "this.stocksService.getMemoForStock"
+    ],
+    "verification": "Loopback status or unauthenticated rejection verified only",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Memo",
+    "request": "symbol path",
+    "response": "persisted or fixture memo",
+    "database": "Company and AIMemo reads/writes",
+    "consumer": "IntelligenceMemo",
+    "external": "Gemini on cache miss",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200,
+      401
+    ]
+  },
+  {
+    "method": "POST",
+    "route": "/stocks/sync/live",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 56,
+    "handler": "syncLivePrices",
+    "parameters": [],
+    "authentication": "Bearer JWT",
+    "roles": [
+      "ADMIN",
+      "SUPERADMIN"
+    ],
+    "calls": [
+      "Post",
+      "UseGuards",
+      "Roles",
+      "this.stocksService.syncLivePrices"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 201,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Live price sync",
+    "request": "None",
+    "response": "sync status/count object",
+    "database": "Price upserts and ScraperLog",
+    "consumer": "AdminPage",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      201,
+      401,
+      403
+    ]
+  },
+  {
+    "method": "POST",
+    "route": "/stocks/sync/historical",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 67,
+    "handler": "syncHistoricalData",
+    "parameters": [
+      {
+        "name": "body",
+        "type": "{ symbols?: string[] }",
+        "optional": false,
+        "rest": false
+      }
+    ],
+    "authentication": "Bearer JWT",
+    "roles": [
+      "ADMIN",
+      "SUPERADMIN"
+    ],
+    "calls": [
+      "Post",
+      "UseGuards",
+      "Roles",
+      "Body",
+      "this.stocksService.syncHistoricalData"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 201,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Historical sync",
+    "request": "JSON optional symbols array",
+    "response": "sync status/count object",
+    "database": "Company/membership read, Price upserts and ScraperLog",
+    "consumer": "AdminPage",
+    "external": "Configured historical HTTP source",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      201,
+      401,
+      403
+    ]
+  },
+  {
+    "method": "POST",
+    "route": "/stocks/sync/psx-header",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 78,
+    "handler": "syncPSXHeader",
+    "parameters": [],
+    "authentication": "Bearer JWT",
+    "roles": [
+      "ADMIN",
+      "SUPERADMIN"
+    ],
+    "calls": [
+      "Post",
+      "UseGuards",
+      "Roles",
+      "this.stocksService.syncPSXHeader"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 201,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Index ZIP sync",
+    "request": "None",
+    "response": "sync status/count object",
+    "database": "Company/KMI30Index upserts and ScraperLog",
+    "consumer": "AdminPage",
+    "external": "PSX ZIP",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      201,
+      401,
+      403
+    ]
+  },
+  {
+    "method": "POST",
+    "route": "/stocks/audit/shariah",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 89,
+    "handler": "auditShariah",
+    "parameters": [],
+    "authentication": "Bearer JWT",
+    "roles": [
+      "ADMIN",
+      "SUPERADMIN"
+    ],
+    "calls": [
+      "Post",
+      "UseGuards",
+      "Roles",
+      "this.stocksService.auditAllShariah"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 201,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Shariah audit",
+    "request": "None",
+    "response": "audit result/summary",
+    "database": "KMI30Index/Fundamentals/ShariaCompliance",
+    "consumer": "AdminPage",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      201,
+      401,
+      403
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/market/news",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 100,
+    "handler": "getMarketNews",
+    "parameters": [],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Get",
+      "this.stocksService.getMarketNews"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "News",
+    "request": "None",
+    "response": "article array with sentiment/relevance",
+    "database": "None",
+    "consumer": "News page/widget",
+    "external": "NewsAPI",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/market/macro",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 108,
+    "handler": "getMacroIndicators",
+    "parameters": [],
+    "authentication": "Public",
+    "roles": [],
+    "calls": [
+      "Get",
+      "this.stocksService.getMacroIndicators"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Macro",
+    "request": "None",
+    "response": "indicator array with units/trends",
+    "database": "None",
+    "consumer": "News page/macro widget",
+    "external": "IMF request, constants returned",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/shariah/non-compliant",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 116,
+    "handler": "getNonCompliant",
+    "parameters": [],
+    "authentication": "Bearer JWT",
+    "roles": [],
+    "calls": [
+      "Get",
+      "UseGuards",
+      "this.stocksService.getNonCompliantCompanies"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Noncompliant stock list",
+    "request": "None",
+    "response": "failed compliance rows with company",
+    "database": "ShariaCompliance query",
+    "consumer": "Shariah page",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200,
+      401
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/admin/logs/scraper",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 125,
+    "handler": "getScraperLogs",
+    "parameters": [],
+    "authentication": "Bearer JWT",
+    "roles": [
+      "SUPERADMIN"
+    ],
+    "calls": [
+      "Get",
+      "UseGuards",
+      "Roles",
+      "this.stocksService.getScraperLogs"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Scraper log list",
+    "request": "None",
+    "response": "recent scraper log records",
+    "database": "ScraperLog query",
+    "consumer": "AdminPage",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200,
+      401,
+      403
+    ]
+  },
+  {
+    "method": "GET",
+    "route": "/stocks/admin/logs/latency",
+    "path": "backend/src/stocks/stocks.controller.ts",
+    "line": 136,
+    "handler": "getLatencyLogs",
+    "parameters": [],
+    "authentication": "Bearer JWT",
+    "roles": [
+      "ADMIN",
+      "SUPERADMIN"
+    ],
+    "calls": [
+      "Get",
+      "UseGuards",
+      "Roles",
+      "this.stocksService.getLatencyLogs"
+    ],
+    "verification": "Static controller metadata",
+    "nominalSuccess": 200,
+    "tests": "No matching first-party test files found. See runtime report for targeted probes.",
+    "purpose": "Latency log list",
+    "request": "None",
+    "response": "recent latency log records",
+    "database": "APILog query",
+    "consumer": "AdminPage",
+    "external": "None in active handler",
+    "routeRateLimit": "No active throttling guard identified",
+    "statuses": [
+      200,
+      401,
+      403
+    ]
+  }
+]

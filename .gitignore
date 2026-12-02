@@ -50,3 +50,18 @@ Thumbs.db
 # Temporary files
 tmp/
 temp/
+
+# Local service data and generated artifacts
+data/*
+!data/.gitignore
+artifacts/*
+!artifacts/.gitkeep
+.venv/
+__pycache__/
+.pytest_cache/
+.turbo/
+!logs/
+logs/*
+!logs/.gitignore
+
+.prisma-generate-*/

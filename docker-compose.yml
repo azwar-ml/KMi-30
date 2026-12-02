@@ -1,73 +1,58 @@
-version: '3.8'
-
 services:
-  # PostgreSQL Database
   db:
     image: postgres:16-alpine
     environment:
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
       POSTGRES_DB: kmi_30_dev
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
-    networks:
-      - kmi-30-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d kmi_30_dev"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
 
-  # Redis (for caching/sessions - optional)
   redis:
     image: redis:7-alpine
     ports:
-      - "6379:6379"
-    networks:
-      - kmi-30-network
+      - "127.0.0.1:6379:6379"
 
-  # Backend Service (NestJS)
   backend:
     build:
-      context: ./backend
-      dockerfile: Dockerfile
+      context: .
+      dockerfile: infrastructure/docker/api.Dockerfile
     environment:
-      DATABASE_URL: postgresql://postgres:postgres@db:5432/kmi_30_dev
-      API_URL: http://localhost:3000
-      WEB_URL: http://localhost:3001
-      GEMINI_API_KEY: ${GEMINI_API_KEY}
-      NEWS_API_KEY: ${NEWS_API_KEY}
-      JWT_SECRET: ${JWT_SECRET}
-      NODE_ENV: development
+      API_PORT: "8000"
+      DATABASE_URL: ${COMPOSE_DATABASE_URL:?set COMPOSE_DATABASE_URL}
+      WEB_URL: ${WEB_URL:-http://localhost:${WEB_PORT:-3000}}
+      PSXDATA_API_URL: ${PSXDATA_API_URL:-}
+      ENABLE_VERIFIED_HISTORICAL_INGESTION: ${ENABLE_VERIFIED_HISTORICAL_INGESTION:-false}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      NEWS_API_KEY: ${NEWS_API_KEY:-}
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET}
+      REDIS_URL: ${COMPOSE_REDIS_URL:-}
+      NODE_ENV: production
     ports:
-      - "3000:3000"
+      - "${API_PORT:-8000}:8000"
     depends_on:
-      - db
-      - redis
-    networks:
-      - kmi-30-network
-    volumes:
-      - ./backend/src:/app/src
-      - ./backend/dist:/app/dist
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_started
 
-  # Frontend Service (Next.js) - optional, usually run locally
   frontend:
     build:
-      context: ./frontend
-      dockerfile: Dockerfile
-    environment:
-      NEXT_PUBLIC_API_URL: http://localhost:3000
-      API_URL: http://backend:3000
+      context: .
+      dockerfile: infrastructure/docker/web.Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:${API_PORT:-8000}}
     ports:
-      - "3001:3001"
+      - "${WEB_PORT:-3000}:3000"
     depends_on:
       - backend
-    networks:
-      - kmi-30-network
-    volumes:
-      - ./frontend/src:/app/src
-      - ./frontend/app:/app/app
 
 volumes:
   postgres_data:
-
-networks:
-  kmi-30-network:
-    driver: bridge

@@ -1,0 +1,369 @@
+[
+  {
+    "name": "API_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/main.ts:33"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "API location advertised in backend log",
+    "defaultBehavior": "localhost default",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "WEB_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/main.ts:17"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Allowed UI origin",
+    "defaultBehavior": "localhost frontend",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "PORT",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/main.ts:30"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Nest listener port",
+    "defaultBehavior": "3000",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "NEXT_PUBLIC_API_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "frontend/src/context/AuthContext.tsx:64",
+      "frontend/src/context/AuthContext.tsx:98",
+      "frontend/src/lib/api.ts:3"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Browser API base",
+    "defaultBehavior": "Axios localhost; AuthContext none",
+    "applicability": "Browser build and runtime"
+  },
+  {
+    "name": "DATABASE_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/prisma/schema.prisma:9"
+    ],
+    "sensitive": true,
+    "required": "Required by Prisma",
+    "purpose": "Prisma connection",
+    "defaultBehavior": "none in schema",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "JWT_SECRET",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/auth/auth.module.ts:18",
+      "backend/src/auth/jwt.strategy.ts:21"
+    ],
+    "sensitive": true,
+    "required": "Conditional or runtime default",
+    "purpose": "Bearer signing and validation",
+    "defaultBehavior": "built-in development fallback",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "JWT_EXPIRATION",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [],
+    "sensitive": false,
+    "required": "No application consumer found",
+    "purpose": "Intended signing lifetime",
+    "defaultBehavior": "Auth module uses fixed 24h",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "GEMINI_API_KEY",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/health/health.service.ts:48",
+      "backend/src/stocks/intelligence.service.ts:38"
+    ],
+    "sensitive": true,
+    "required": "Conditional or runtime default",
+    "purpose": "Gemini credentials and ping gating",
+    "defaultBehavior": "absent disables real generation or triggers fallback",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "GEMINI_MODEL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [],
+    "sensitive": false,
+    "required": "No application consumer found",
+    "purpose": "Intended model selector",
+    "defaultBehavior": "provider URL uses fixed model",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "PSX_API_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/stocks/mock-psx-api.service.ts:171"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Optional bridge URL",
+    "defaultBehavior": "local bridge",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "PSXDATA_API_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/stocks/data-engine.service.ts:129"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Historical API base",
+    "defaultBehavior": "fixed provider URL",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "NEWS_API_KEY",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/stocks/data-engine.service.ts:262",
+      "backend/src/stocks/data-sources.service.ts:37"
+    ],
+    "sensitive": true,
+    "required": "Conditional or runtime default",
+    "purpose": "News provider credentials",
+    "defaultBehavior": "empty or skipped depending on service",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "IMF_API_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/stocks/data-sources.service.ts:38"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Intended macro API base",
+    "defaultBehavior": "configuration ignored by hardcoded endpoint",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "LOG_LEVEL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [],
+    "sensitive": false,
+    "required": "No application consumer found",
+    "purpose": "Intended runtime configuration",
+    "defaultBehavior": "No active consumer seen",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "NODE_ENV",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "frontend/src/app/error.tsx:63"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Development-only error details",
+    "defaultBehavior": "framework supplied",
+    "applicability": "Backend and frontend framework mode"
+  },
+  {
+    "name": "ENABLE_SCRAPER",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [],
+    "sensitive": false,
+    "required": "No application consumer found",
+    "purpose": "Intended feature toggle",
+    "defaultBehavior": "No active consumer seen",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "ENABLE_ML_TRAINING",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [],
+    "sensitive": false,
+    "required": "No application consumer found",
+    "purpose": "Intended feature toggle",
+    "defaultBehavior": "No active consumer seen",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "ENABLE_GEMINI_MEMOS",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [],
+    "sensitive": false,
+    "required": "No application consumer found",
+    "purpose": "Intended feature toggle",
+    "defaultBehavior": "No active consumer seen",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "ENABLE_SHARIAH_AUDIT",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [],
+    "sensitive": false,
+    "required": "No application consumer found",
+    "purpose": "Intended feature toggle",
+    "defaultBehavior": "No active consumer seen",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "REDIS_URL",
+    "definedIn": [
+      ".env.example",
+      ".env",
+      "backend/.env",
+      "frontend/.env"
+    ],
+    "evidence": [
+      "backend/src/cache/cache.module.ts:16"
+    ],
+    "sensitive": true,
+    "required": "Conditional or runtime default",
+    "purpose": "Select Redis cache",
+    "defaultBehavior": "memory branch",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "REDIS_HOST",
+    "definedIn": [],
+    "evidence": [
+      "backend/src/cache/cache.module.ts:30"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Redis host field in Redis branch",
+    "defaultBehavior": "localhost",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "REDIS_PORT",
+    "definedIn": [],
+    "evidence": [
+      "backend/src/cache/cache.module.ts:31"
+    ],
+    "sensitive": false,
+    "required": "Conditional or runtime default",
+    "purpose": "Redis port field in Redis branch",
+    "defaultBehavior": "6379",
+    "applicability": "Backend, infrastructure or template only"
+  },
+  {
+    "name": "REDIS_PASSWORD",
+    "definedIn": [],
+    "evidence": [
+      "backend/src/cache/cache.module.ts:32"
+    ],
+    "sensitive": true,
+    "required": "Conditional or runtime default",
+    "purpose": "Redis credentials",
+    "defaultBehavior": "optional unset",
+    "applicability": "Backend, infrastructure or template only"
+  }
+]

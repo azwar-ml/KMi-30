@@ -1,0 +1,17 @@
+# Financial intelligence audit
+
+| Calculation | Code and formula | Validity and limitations |
+| --- | --- | --- |
+| Daily move | StocksService.calculateChange at 302, 100 × (latest close − prior close) / prior close | Controlled +10% and short series fallback 0 verified. Inspect source ordering and missing-data semantics for each caller. Unadjusted prices can misstate ex-dividend/split moves. |
+| Shariah ratios | ShariaService.auditCompliance at 26, debt/assets ≤ .33, non-halal income/revenue ≤ .05, illiquid assets/assets ≥ .25 | Code uses truthiness before dividing and passes null ratios if a fundamentals row exists. Zero numerator becomes null. No numerator/denominator validity or period consistency. No-source fundamentals creates flagged default. Thresholds describe code behavior and were not validated against official policy. |
+| Rating | Same function, 5 minus 2 for debt failure, minus 1 for each other failure, floor at 0 | Full pass with zero illiquid assets reproduced. Inclusive thresholds differ from strict inequality in comments. Missing sector exclusions and other policy criteria. |
+| Compliance buffer | calculateMarginOfSafety at 222, minimum of 100 × (limit − ratio) / limit across available debt/income, zero when debt absent | Excludes illiquidity, ratio units convert to percent, distinct from valuation discount. |
+| Compliance rate | getComplianceSummary at 264, 100 × compliant / total | Returns a fixed-decimal string or numerical zero. Client calls a missing controller route. |
+| Two-stage DCF | DCFSliderLab at 29–45, sum FCF₀(1+g)^t/(1+WACC)^t for t=1..5 plus discounted FCF₅(1+.025)/(WACC−.025), rounded to cents | FCF hardcoded to 1000. Algebra valid as a simplified standalone positive-spread perpetuity. No economic source, enterprise-to-equity bridge, share count or sector model. No guard at WACC = terminal growth for prop overrides. |
+| DCF upside | DCFSliderLab at 56, 100 × (value − currentPrice)/currentPrice or zero when falsy | Defaults to illustrative price 1450 and compares different concepts without bridge/unit validation. |
+| Relevance and sentiment | DataSourcesService at 159–209, compare case-insensitive keyword counts; relevance uses 30 exchange points, 50 KMI points and 15 per matched ticker, capped at 100 | Substring matching without entity boundaries, context or negation. Uncalibrated rules. |
+| Equal index weight | DataEngineService.seedKMI30Companies at 334–365, 100/30 | Placeholder for each first-30 entry; not authoritative and less than 100 total when fewer rows. |
+
+Price/valuation presentation assumes PKR in parts of the UI. Ratios are fractions before display. No controlled company-level benchmark, tested valuation accuracy or audited financial methodology found. Persisted fundamental/DCF fields and prompt references do not establish active statement calculation. No substantive FCFF/FCFE construction, WACC/CAPM derivation, comparable valuation, Buffett/Graham rules, profitability/liquidity/solvency/efficiency or earnings-quality engine, dividend engine, technical indicators beyond price-move presentation, backtest, optimization or validated investment signal. The memo recommendation is generated text/parsed data or an illustrative fallback.
+
+Additional daily-change edge case. A zero prior close is unguarded and can yield Infinity or NaN. A missing quote history expressed as 0% is indistinguishable from genuinely flat trading in this helper.
